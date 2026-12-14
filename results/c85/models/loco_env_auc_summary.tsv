@@ -1,0 +1,17 @@
+response	mean_auc	median_auc	min_auc	max_auc	n_classes
+L.Serine	0.57	0.549	0.478	0.721	12
+L.Glutamine	0.547	0.54	0.288	0.794	13
+L.Arginine	0.543	0.516	0.409	0.796	14
+L.Cysteine	0.54	0.546	0.324	0.809	14
+L.Tryptophan	0.539	0.534	0.326	0.695	14
+L.Asparagine	0.537	0.533	0.355	0.809	14
+L.Lysine	0.529	0.515	0.295	0.713	14
+L.Phenylalanine	0.526	0.532	0.326	0.653	14
+L.Threonine	0.524	0.518	0.396	0.667	14
+L.Proline	0.519	0.52	0.379	0.624	14
+L.Leucine	0.508	0.5	0.33	0.699	14
+L.Methionine	0.508	0.5	0.342	0.65	14
+L.Tyrosine	0.502	0.543	0.219	0.656	14
+L.Isoleucine	0.5	0.501	0.369	0.625	14
+L.Histidine	0.499	0.506	0.402	0.578	14
+L.Valine	0.494	0.496	0.332	0.645	14

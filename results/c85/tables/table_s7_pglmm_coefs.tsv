@@ -1,0 +1,128 @@
+Amino acid	Term	Estimate (log-odds)	Std. error	z	LRT <cf><87><c2><b2>	LRT df	LRT P	LRT P adj	Sig
+Lysine	Intercept (bin 0)	-6.802	0.708	-9.614	1762.46	7	0	0	***
+Lysine	other_auxos_bin1-2	1.758	0.764	2.299	1762.46	7	0	0	***
+Lysine	other_auxos_bin3-4	3.156	0.74	4.266	1762.46	7	0	0	***
+Lysine	other_auxos_bin5-6	3.435	0.758	4.531	1762.46	7	0	0	***
+Lysine	other_auxos_bin7-8	4.212	0.739	5.703	1762.46	7	0	0	***
+Lysine	other_auxos_bin9-10	5.546	0.717	7.736	1762.46	7	0	0	***
+Lysine	other_auxos_bin11-12	6.249	0.712	8.775	1762.46	7	0	0	***
+Lysine	other_auxos_bin13+	7.473	0.717	10.423	1762.46	7	0	0	***
+Isoleucine	Intercept (bin 0)	-6.396	0.578	-11.07	4909.86	7	0	0	***
+Isoleucine	other_auxos_bin1-2	4.151	0.583	7.122	4909.86	7	0	0	***
+Isoleucine	other_auxos_bin3-4	5.836	0.582	10.025	4909.86	7	0	0	***
+Isoleucine	other_auxos_bin5-6	6.972	0.587	11.874	4909.86	7	0	0	***
+Isoleucine	other_auxos_bin7-8	8.262	0.597	13.828	4909.86	7	0	0	***
+Isoleucine	other_auxos_bin9-10	9.276	0.608	15.267	4909.86	7	0	0	***
+Isoleucine	other_auxos_bin11-12	9.517	0.621	15.315	4909.86	7	0	0	***
+Isoleucine	other_auxos_bin13+	9.467	0.655	14.453	4909.86	7	0	0	***
+Arginine	Intercept (bin 0)	-4.237	0.198	-21.447	4037.4	7	0	0	***
+Arginine	other_auxos_bin1-2	1.388	0.222	6.257	4037.4	7	0	0	***
+Arginine	other_auxos_bin3-4	2.441	0.22	11.073	4037.4	7	0	0	***
+Arginine	other_auxos_bin5-6	3.368	0.224	15.065	4037.4	7	0	0	***
+Arginine	other_auxos_bin7-8	4.471	0.223	20.035	4037.4	7	0	0	***
+Arginine	other_auxos_bin9-10	5.657	0.223	25.383	4037.4	7	0	0	***
+Arginine	other_auxos_bin11-12	6.981	0.275	25.363	4037.4	7	0	0	***
+Arginine	other_auxos_bin13+	7.642	0.41	18.632	4037.4	7	0	0	***
+Glutamine	Intercept (bin 0)	-5.549	0.379	-14.653	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Glutamine	other_auxos_bin1-2	0.325	0.494	0.658	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Glutamine	other_auxos_bin3-4	1.002	0.506	1.982	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Glutamine	other_auxos_bin5-6	0.902	0.629	1.434	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Glutamine	other_auxos_bin7-8	0.849	0.693	1.225	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Glutamine	other_auxos_bin9-10	2.551	0.446	5.722	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Glutamine	other_auxos_bin11-12	4.216	0.391	10.796	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Glutamine	other_auxos_bin13+	5.491	0.392	13.991	1138.37	7	1.4999999999999993e-241	1.5999999999999993e-241	***
+Serine	Intercept (bin 0)	-3.401	0.131	-25.906	199.58	7	1.41e-39	1.41e-39	***
+Serine	other_auxos_bin1-2	0.728	0.162	4.5	199.58	7	1.41e-39	1.41e-39	***
+Serine	other_auxos_bin3-4	1.145	0.176	6.499	199.58	7	1.41e-39	1.41e-39	***
+Serine	other_auxos_bin5-6	0.778	0.239	3.257	199.58	7	1.41e-39	1.41e-39	***
+Serine	other_auxos_bin7-8	0.593	0.27	2.192	199.58	7	1.41e-39	1.41e-39	***
+Serine	other_auxos_bin9-10	0.964	0.226	4.257	199.58	7	1.41e-39	1.41e-39	***
+Serine	other_auxos_bin11-12	1.046	0.197	5.318	199.58	7	1.41e-39	1.41e-39	***
+Serine	other_auxos_bin13+	2.293	0.171	13.432	199.58	7	1.41e-39	1.41e-39	***
+Methionine	Intercept (bin 0)	-2.092	0.071	-29.413	2823.72	7	0	0	***
+Methionine	other_auxos_bin1-2	0.612	0.094	6.539	2823.72	7	0	0	***
+Methionine	other_auxos_bin3-4	1.017	0.108	9.439	2823.72	7	0	0	***
+Methionine	other_auxos_bin5-6	1.863	0.12	15.466	2823.72	7	0	0	***
+Methionine	other_auxos_bin7-8	2.638	0.131	20.16	2823.72	7	0	0	***
+Methionine	other_auxos_bin9-10	3.738	0.132	28.374	2823.72	7	0	0	***
+Methionine	other_auxos_bin11-12	4.98	0.217	22.903	2823.72	7	0	0	***
+Methionine	other_auxos_bin13+	5.179	0.316	16.368	2823.72	7	0	0	***
+Tryptophan	Intercept (bin 0)	-1.778	0.062	-28.656	2419.11	6	0	0	***
+Tryptophan	other_auxos_bin1-2	0.741	0.082	9.044	2419.11	6	0	0	***
+Tryptophan	other_auxos_bin3-4	1.646	0.096	17.113	2419.11	6	0	0	***
+Tryptophan	other_auxos_bin5-6	1.81	0.121	14.967	2419.11	6	0	0	***
+Tryptophan	other_auxos_bin7-8	2.467	0.124	19.865	2419.11	6	0	0	***
+Tryptophan	other_auxos_bin9-10	4.021	0.153	26.359	2419.11	6	0	0	***
+Tryptophan	other_auxos_bin11-12	6.135	0.416	14.763	2419.11	6	0	0	***
+Phenylalanine	Intercept (bin 0)	-3.052	0.111	-27.49	3934.88	7	0	0	***
+Phenylalanine	other_auxos_bin1-2	0.855	0.135	6.32	3934.88	7	0	0	***
+Phenylalanine	other_auxos_bin3-4	1.537	0.143	10.766	3934.88	7	0	0	***
+Phenylalanine	other_auxos_bin5-6	2.561	0.149	17.192	3934.88	7	0	0	***
+Phenylalanine	other_auxos_bin7-8	3.742	0.155	24.146	3934.88	7	0	0	***
+Phenylalanine	other_auxos_bin9-10	5.06	0.169	29.939	3934.88	7	0	0	***
+Phenylalanine	other_auxos_bin11-12	6.353	0.271	23.455	3934.88	7	0	0	***
+Phenylalanine	other_auxos_bin13+	7.848	0.719	10.92	3934.88	7	0	0	***
+Tyrosine	Intercept (bin 0)	-3.688	0.151	-24.434	3716.89	7	0	0	***
+Tyrosine	other_auxos_bin1-2	1.329	0.172	7.741	3716.89	7	0	0	***
+Tyrosine	other_auxos_bin3-4	2.082	0.177	11.763	3716.89	7	0	0	***
+Tyrosine	other_auxos_bin5-6	2.866	0.184	15.588	3716.89	7	0	0	***
+Tyrosine	other_auxos_bin7-8	3.874	0.183	21.172	3716.89	7	0	0	***
+Tyrosine	other_auxos_bin9-10	5.172	0.184	28.063	3716.89	7	0	0	***
+Tyrosine	other_auxos_bin11-12	6.143	0.225	27.292	3716.89	7	0	0	***
+Tyrosine	other_auxos_bin13+	7.791	0.526	14.804	3716.89	7	0	0	***
+Cysteine	Intercept (bin 0)	-4.404	0.215	-20.529	1551.24	7	0	0	***
+Cysteine	other_auxos_bin1-2	0.789	0.259	3.047	1551.24	7	0	0	***
+Cysteine	other_auxos_bin3-4	1.972	0.248	7.945	1551.24	7	0	0	***
+Cysteine	other_auxos_bin5-6	2.461	0.261	9.434	1551.24	7	0	0	***
+Cysteine	other_auxos_bin7-8	2.573	0.267	9.637	1551.24	7	0	0	***
+Cysteine	other_auxos_bin9-10	3.207	0.244	13.15	1551.24	7	0	0	***
+Cysteine	other_auxos_bin11-12	3.953	0.228	17.334	1551.24	7	0	0	***
+Cysteine	other_auxos_bin13+	5.476	0.252	21.731	1551.24	7	0	0	***
+Leucine	Intercept (bin 0)	-4.551	0.231	-19.73	4834.74	7	0	0	***
+Leucine	other_auxos_bin1-2	1.491	0.256	5.825	4834.74	7	0	0	***
+Leucine	other_auxos_bin3-4	3.288	0.244	13.464	4834.74	7	0	0	***
+Leucine	other_auxos_bin5-6	4.614	0.249	18.492	4834.74	7	0	0	***
+Leucine	other_auxos_bin7-8	5.977	0.265	22.555	4834.74	7	0	0	***
+Leucine	other_auxos_bin9-10	7.11	0.283	25.112	4834.74	7	0	0	***
+Leucine	other_auxos_bin11-12	7.044	0.287	24.527	4834.74	7	0	0	***
+Leucine	other_auxos_bin13+	8.941	0.625	14.304	4834.74	7	0	0	***
+Histidine	Intercept (bin 0)	-2.768	0.097	-28.534	3807.28	7	0	0	***
+Histidine	other_auxos_bin1-2	1.014	0.117	8.683	3807.28	7	0	0	***
+Histidine	other_auxos_bin3-4	1.635	0.126	12.957	3807.28	7	0	0	***
+Histidine	other_auxos_bin5-6	2.46	0.14	17.613	3807.28	7	0	0	***
+Histidine	other_auxos_bin7-8	3.513	0.144	24.431	3807.28	7	0	0	***
+Histidine	other_auxos_bin9-10	5.487	0.2	27.48	3807.28	7	0	0	***
+Histidine	other_auxos_bin11-12	6.429	0.308	20.871	3807.28	7	0	0	***
+Histidine	other_auxos_bin13+	8.257	1.007	8.201	3807.28	7	0	0	***
+Proline	Intercept (bin 0)	-2.659	0.092	-28.847	2962.68	7	0	0	***
+Proline	other_auxos_bin1-2	1.128	0.11	10.249	2962.68	7	0	0	***
+Proline	other_auxos_bin3-4	1.946	0.118	16.456	2962.68	7	0	0	***
+Proline	other_auxos_bin5-6	2.608	0.136	19.146	2962.68	7	0	0	***
+Proline	other_auxos_bin7-8	3.328	0.143	23.294	2962.68	7	0	0	***
+Proline	other_auxos_bin9-10	4.176	0.143	29.196	2962.68	7	0	0	***
+Proline	other_auxos_bin11-12	4.99	0.183	27.291	2962.68	7	0	0	***
+Proline	other_auxos_bin13+	5.545	0.3	18.511	2962.68	7	0	0	***
+Asparagine	Intercept (bin 0)	-4.605	0.237	-19.437	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Asparagine	other_auxos_bin1-2	0.267	0.314	0.852	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Asparagine	other_auxos_bin3-4	0.868	0.328	2.65	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Asparagine	other_auxos_bin5-6	1.436	0.343	4.191	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Asparagine	other_auxos_bin7-8	1.981	0.321	6.179	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Asparagine	other_auxos_bin9-10	2.707	0.278	9.728	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Asparagine	other_auxos_bin11-12	3.831	0.251	15.276	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Asparagine	other_auxos_bin13+	4.973	0.262	18.998	1318.49	7	1.6599999999999992e-280	1.8999999999999988e-280	***
+Valine	Intercept (bin 0)	-5.703	0.409	-13.947	4221.71	7	0	0	***
+Valine	other_auxos_bin1-2	3.567	0.415	8.588	4221.71	7	0	0	***
+Valine	other_auxos_bin3-4	5.269	0.415	12.701	4221.71	7	0	0	***
+Valine	other_auxos_bin5-6	6.396	0.423	15.139	4221.71	7	0	0	***
+Valine	other_auxos_bin7-8	7.768	0.441	17.633	4221.71	7	0	0	***
+Valine	other_auxos_bin9-10	8.833	0.461	19.157	4221.71	7	0	0	***
+Valine	other_auxos_bin11-12	7.652	0.434	17.647	4221.71	7	0	0	***
+Valine	other_auxos_bin13+	5.544	0.426	13.025	4221.71	7	0	0	***
+Threonine	Intercept (bin 0)	-2.822	0.1	-28.355	3493.56	7	0	0	***
+Threonine	other_auxos_bin1-2	1.046	0.119	8.783	3493.56	7	0	0	***
+Threonine	other_auxos_bin3-4	1.57	0.13	12.035	3493.56	7	0	0	***
+Threonine	other_auxos_bin5-6	2.581	0.138	18.752	3493.56	7	0	0	***
+Threonine	other_auxos_bin7-8	3.785	0.154	24.564	3493.56	7	0	0	***
+Threonine	other_auxos_bin9-10	4.864	0.164	29.717	3493.56	7	0	0	***
+Threonine	other_auxos_bin11-12	5.521	0.213	25.884	3493.56	7	0	0	***
+Threonine	other_auxos_bin13+	5.591	0.284	19.669	3493.56	7	0	0	***

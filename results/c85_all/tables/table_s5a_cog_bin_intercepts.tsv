@@ -1,0 +1,19 @@
+COG category	COG ID	Intercept (%)
+Energy Production	cog_C	9.328
+Cell Cycle	cog_D	2.09
+Amino Acid Transport	cog_E	9.968
+Nucleotide Transport	cog_F	4.557
+Carbohydrate Transport	cog_G	10.263
+Coenzyme Transport	cog_H	6.708
+Lipid Transport	cog_I	3.217
+Translation	cog_J	9.531
+Transcription	cog_K	8.73
+Replication/Repair	cog_L	8.576
+Cell Wall	cog_M	8.057
+Motility	cog_N	2.014
+Posttrans. Mod.	cog_O	3.966
+Inorganic Ion Transport	cog_P	7.868
+Secondary Metabolites	cog_Q	1.931
+Signal Transduction	cog_T	4.785
+Intracellular Traffic	cog_U	3.554
+Defense	cog_V	2.329

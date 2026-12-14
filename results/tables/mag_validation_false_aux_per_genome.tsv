@@ -1,0 +1,9 @@
+band	n_bins	false_aux_per_bin	quantity	value
+86-90	6	1.1666666666666667	NA	NA
+90-95	11	0.2727272727272727	NA	NA
+95-98	38	0.18421052631578946	NA	NA
+>=98	98	0.04081632653061224	NA	NA
+NA	17	NA	false auxotrophies per bin, <95% completeness	0.5882352941176471
+NA	98	NA	false auxotrophies per bin, >=98% completeness	0.04081632653061224
+NA	NA	NA	expected false auxotrophies per study MAG	0.2368982855644716
+NA	NA	NA	mean auxotrophies per study MAG	4.014547217844595

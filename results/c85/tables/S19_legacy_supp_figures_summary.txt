@@ -1,0 +1,9 @@
+S1: dAIC(phylo - GLM) range -1874 to -64; all negative: TRUE
+S2: 63 environment-amino acid coefficients; r(GLM, phylo) = 0.827; |shift| > 0.3: 21
+S4: isolates n = 8149 (median 0, mean 1.96); MAGs n = 8249 (median 2, mean 4.01); Wilcoxon P = 0
+S5: 8175 of 8249 MAGs with contig count; Spearman rho(contigs, burden) = -0.030 (P = 0.0075); per bin: 1 n=60 mean=7.32; 2-10 n=281 mean=4.87; 11-50 n=2405 mean=4.26; 51-100 n=2100 mean=3.90; 101-500 n=3173 mean=3.68; 500+ n=156 mean=3.83
+S6: >=98% completeness: MAGs n = 3409, isolates n = 7628; MAG > isolate for 15 of 16 amino acids
+S7: Pearson r(half-life, AIC benefit) = 0.595 (P = 0.015)
+S8: n = 4562 MAGs; env dAIC alone 51-274, given COGs -20.8 to 17.2; change -260 to -51; all negative: TRUE
+S11: Pearson r(half-life, mean shift) = 0.659 (P = 0.0055); shift range 1.1 to 25.9 pp
+S21: n = 6754 MAGs; prototroph MPD < auxotroph MPD for 16 of 16

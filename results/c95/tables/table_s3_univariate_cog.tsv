@@ -1,0 +1,289 @@
+Amino acid	COG category	COG class	Log-odds (per 1 SD)	Std. error	Z value	P value	P adj (BH)	Sig	Convergence warning	Convergence verdict	n	Sign stable
+Lysine	Energy Production	Metabolism	-0.111	0.043	2.564	0.0103	0.0145	*	NA	interior	4392	yes
+Lysine	Cell Cycle	Cellular Processes	0.147	0.046	-3.192	0.00141	0.00261	**	NA	interior	4392	yes
+Lysine	Amino Acid Transport	Metabolism	-0.165	0.051	3.247	0.00117	0.0023	**	NA	interior	4392	yes
+Lysine	Nucleotide Transport	Metabolism	0.229	0.057	-4.044	5.25e-5	1.45e-4	***	NA	interior	4392	yes
+Lysine	Carbohydrate Transport	Metabolism	-0.072	0.045	1.621	0.105	0.115	NA	NA	interior	4392	yes
+Lysine	Coenzyme Transport	Metabolism	-0.153	0.047	3.236	0.00121	0.00232	**	NA	interior	4392	no
+Lysine	Lipid Transport	Metabolism	-0.079	0.043	1.813	0.0698	0.0785	NA	NA	interior	4392	no
+Lysine	Translation	Information Storage	0.622	0.084	-7.367	1.75e-13	3.14e-12	***	NA	interior	4392	yes
+Lysine	Transcription	Information Storage	-0.109	0.041	2.634	0.00845	0.012	*	NA	interior	4392	yes
+Lysine	Replication/Repair	Information Storage	0.131	0.038	-3.438	5.85e-4	0.00126	**	NA	interior	4392	yes
+Lysine	Cell Wall	Cellular Processes	0.135	0.047	-2.877	0.00401	0.00628	**	NA	interior	4392	yes
+Lysine	Motility	Cellular Processes	-0.106	0.045	2.345	0.019	0.0244	*	NA	interior	4392	yes
+Lysine	Posttrans. Mod	Cellular Processes	0.184	0.05	-3.662	2.5e-4	5.95e-4	***	NA	interior	4392	yes
+Lysine	Inorganic Ion Transport	Metabolism	-0.099	0.041	2.384	0.0171	0.0224	*	NA	interior	4392	yes
+Lysine	Secondary Metabolites	Metabolism	-0.116	0.05	2.348	0.0189	0.0244	*	NA	interior	4392	yes
+Lysine	Signal Transduction	Cellular Processes	-0.191	0.048	4.011	6.05e-5	1.66e-4	***	NA	interior	4392	yes
+Lysine	Intracellular Traffic	Cellular Processes	0.083	0.046	-1.777	0.0756	0.084	NA	NA	interior	4392	yes
+Lysine	Defense	Cellular Processes	-0.077	0.041	1.884	0.0595	0.068	NA	NA	interior	4392	yes
+Isoleucine	Energy Production	Metabolism	-0.124	0.038	3.264	0.0011	0.00223	**	NA	interior	4392	yes
+Isoleucine	Cell Cycle	Cellular Processes	0.224	0.038	-5.952	2.65e-9	2.38e-8	***	NA	interior	4392	yes
+Isoleucine	Amino Acid Transport	Metabolism	-0.311	0.047	6.62	3.6e-11	5.18e-10	***	NA	interior	4392	yes
+Isoleucine	Nucleotide Transport	Metabolism	0.257	0.042	-6.076	1.24e-9	1.19e-8	***	NA	interior	4392	yes
+Isoleucine	Carbohydrate Transport	Metabolism	-0.086	0.043	2.027	0.0426	0.0499	*	NA	interior	4392	yes
+Isoleucine	Coenzyme Transport	Metabolism	-0.197	0.041	4.824	1.41e-6	6.24e-6	***	NA	interior	4392	yes
+Isoleucine	Lipid Transport	Metabolism	-0.038	0.039	0.969	0.333	0.335	NA	NA	interior	4392	yes
+Isoleucine	Translation	Information Storage	0.491	0.048	-10.274	9.2e-25	6.63e-23	***	NA	interior	4392	yes
+Isoleucine	Transcription	Information Storage	-0.123	0.041	3.036	0.0024	0.00415	**	NA	interior	4392	yes
+Isoleucine	Replication/Repair	Information Storage	0.136	0.033	-4.188	2.81e-5	8.26e-5	***	NA	interior	4392	yes
+Isoleucine	Cell Wall	Cellular Processes	0.252	0.049	-5.151	2.59e-7	1.38e-6	***	NA	interior	4392	yes
+Isoleucine	Motility	Cellular Processes	-0.079	0.042	1.851	0.0641	0.0725	NA	NA	interior	4392	yes
+Isoleucine	Posttrans. Mod	Cellular Processes	0.26	0.047	-5.517	3.45e-8	2.31e-7	***	NA	interior	4392	yes
+Isoleucine	Inorganic Ion Transport	Metabolism	-0.214	0.039	5.427	5.73e-8	3.75e-7	***	NA	interior	4392	yes
+Isoleucine	Secondary Metabolites	Metabolism	-0.141	0.044	3.251	0.00115	0.00228	**	NA	interior	4392	yes
+Isoleucine	Signal Transduction	Cellular Processes	-0.173	0.037	4.634	3.59e-6	1.38e-5	***	NA	interior	4392	yes
+Isoleucine	Intracellular Traffic	Cellular Processes	0.156	0.043	-3.646	2.66e-4	6.29e-4	***	NA	interior	4392	yes
+Isoleucine	Defense	Cellular Processes	0.077	0.04	-1.916	0.0554	0.0638	NA	NA	interior	4392	yes
+Arginine	Energy Production	Metabolism	-0.131	0.036	3.634	2.79e-4	6.44e-4	***	NA	interior	4392	yes
+Arginine	Cell Cycle	Cellular Processes	0.127	0.036	-3.53	4.16e-4	9.21e-4	***	NA	interior	4392	yes
+Arginine	Amino Acid Transport	Metabolism	-0.153	0.042	3.638	2.75e-4	6.44e-4	***	NA	interior	4392	yes
+Arginine	Nucleotide Transport	Metabolism	0.206	0.041	-5.019	5.18e-7	2.37e-6	***	NA	interior	4392	yes
+Arginine	Carbohydrate Transport	Metabolism	0.059	0.039	-1.523	0.128	0.137	NA	NA	interior	4392	yes
+Arginine	Coenzyme Transport	Metabolism	-0.095	0.037	2.547	0.0109	0.0151	*	NA	interior	4392	yes
+Arginine	Lipid Transport	Metabolism	-0.052	0.037	1.383	0.167	0.175	NA	NA	interior	4392	yes
+Arginine	Translation	Information Storage	0.401	0.05	-8.007	1.17e-15	2.81e-14	***	NA	interior	4392	yes
+Arginine	Transcription	Information Storage	-0.09	0.037	2.415	0.0157	0.021	*	NA	interior	4392	yes
+Arginine	Replication/Repair	Information Storage	0.127	0.031	-4.098	4.16e-5	1.16e-4	***	NA	interior	4392	yes
+Arginine	Cell Wall	Cellular Processes	0.234	0.046	-5.146	2.66e-7	1.39e-6	***	NA	interior	4392	yes
+Arginine	Motility	Cellular Processes	-0.122	0.04	3.035	0.00241	0.00415	**	NA	interior	4392	yes
+Arginine	Posttrans. Mod	Cellular Processes	0.225	0.045	-5.036	4.74e-7	2.2e-6	***	NA	interior	4392	yes
+Arginine	Inorganic Ion Transport	Metabolism	-0.127	0.036	3.47	5.2e-4	0.00113	**	NA	interior	4392	yes
+Arginine	Secondary Metabolites	Metabolism	-0.118	0.041	2.858	0.00427	0.00664	**	NA	interior	4392	yes
+Arginine	Signal Transduction	Cellular Processes	-0.188	0.036	5.207	1.92e-7	1.11e-6	***	NA	interior	4392	yes
+Arginine	Intracellular Traffic	Cellular Processes	-0.046	0.037	1.227	0.22	0.224	NA	NA	interior	4392	no
+Arginine	Defense	Cellular Processes	0.096	0.038	-2.551	0.0108	0.015	*	NA	interior	4392	yes
+Serine	Energy Production	Metabolism	-0.207	0.062	3.316	9.12e-4	0.00192	**	NA	interior	4392	yes
+Serine	Cell Cycle	Cellular Processes	0.355	0.068	-5.236	1.64e-7	9.83e-7	***	NA	interior	4392	yes
+Serine	Amino Acid Transport	Metabolism	0.095	0.074	-1.283	0.199	0.206	NA	NA	interior	4392	no
+Serine	Nucleotide Transport	Metabolism	0.468	0.068	-6.91	4.84e-12	7.33e-11	***	NA	interior	4392	yes
+Serine	Carbohydrate Transport	Metabolism	0.082	0.075	-1.096	0.273	0.277	NA	NA	interior	4392	no
+Serine	Coenzyme Transport	Metabolism	0.267	0.072	-3.727	1.94e-4	4.77e-4	***	NA	interior	4392	yes
+Serine	Lipid Transport	Metabolism	-0.118	0.054	2.203	0.0276	0.0341	*	NA	interior	4392	yes
+Serine	Translation	Information Storage	0.522	0.063	-8.245	1.65e-16	4.75e-15	***	NA	interior	4392	yes
+Serine	Transcription	Information Storage	-0.217	0.074	2.919	0.00351	0.00559	**	NA	interior	4392	yes
+Serine	Replication/Repair	Information Storage	0.25	0.057	-4.352	1.35e-5	4.62e-5	***	NA	interior	4392	yes
+Serine	Cell Wall	Cellular Processes	0.255	0.079	-3.221	0.00128	0.00242	**	NA	interior	4392	yes
+Serine	Motility	Cellular Processes	-0.189	0.064	2.953	0.00315	0.00516	**	NA	interior	4392	yes
+Serine	Posttrans. Mod	Cellular Processes	0.197	0.075	-2.64	0.00829	0.0119	*	NA	interior	4392	yes
+Serine	Inorganic Ion Transport	Metabolism	-0.218	0.067	3.238	0.0012	0.00232	**	NA	interior	4392	yes
+Serine	Secondary Metabolites	Metabolism	-0.41	0.073	5.613	1.99e-8	1.47e-7	***	NA	interior	4392	yes
+Serine	Signal Transduction	Cellular Processes	-0.268	0.063	4.258	2.06e-5	6.67e-5	***	NA	interior	4392	yes
+Serine	Intracellular Traffic	Cellular Processes	-0.099	0.071	1.401	0.161	0.17	NA	NA	interior	4392	no
+Serine	Defense	Cellular Processes	0.167	0.08	-2.08	0.0375	0.0445	*	NA	interior	4392	yes
+Methionine	Energy Production	Metabolism	-0.076	0.037	2.072	0.0383	0.0452	*	NA	interior	4392	yes
+Methionine	Cell Cycle	Cellular Processes	0.154	0.037	-4.17	3.04e-5	8.77e-5	***	NA	interior	4392	yes
+Methionine	Amino Acid Transport	Metabolism	-0.204	0.043	4.707	2.52e-6	1.02e-5	***	NA	interior	4392	yes
+Methionine	Nucleotide Transport	Metabolism	0.211	0.041	-5.211	1.88e-7	1.11e-6	***	NA	interior	4392	yes
+Methionine	Carbohydrate Transport	Metabolism	-0.093	0.042	2.191	0.0284	0.0344	*	NA	interior	4392	yes
+Methionine	Coenzyme Transport	Metabolism	-0.083	0.04	2.093	0.0363	0.0434	*	NA	interior	4392	yes
+Methionine	Lipid Transport	Metabolism	-0.062	0.041	1.508	0.132	0.141	NA	NA	interior	4392	yes
+Methionine	Translation	Information Storage	0.378	0.046	-8.259	1.47e-16	4.7e-15	***	NA	interior	4392	yes
+Methionine	Transcription	Information Storage	-0.15	0.04	3.743	1.82e-4	4.52e-4	***	NA	interior	4392	yes
+Methionine	Replication/Repair	Information Storage	0.131	0.032	-4.117	3.83e-5	1.08e-4	***	NA	interior	4392	yes
+Methionine	Cell Wall	Cellular Processes	0.181	0.047	-3.83	1.28e-4	3.35e-4	***	NA	interior	4392	yes
+Methionine	Motility	Cellular Processes	-0.105	0.043	2.423	0.0154	0.0206	*	NA	interior	4392	yes
+Methionine	Posttrans. Mod	Cellular Processes	0.258	0.046	-5.581	2.4e-8	1.64e-7	***	NA	interior	4392	yes
+Methionine	Inorganic Ion Transport	Metabolism	-0.151	0.038	3.977	6.98e-5	1.86e-4	***	NA	interior	4392	yes
+Methionine	Secondary Metabolites	Metabolism	-0.127	0.043	2.96	0.00307	0.00506	**	NA	interior	4392	yes
+Methionine	Signal Transduction	Cellular Processes	-0.186	0.036	5.175	2.28e-7	1.26e-6	***	NA	interior	4392	yes
+Methionine	Intracellular Traffic	Cellular Processes	0.117	0.042	-2.793	0.00523	0.00797	**	NA	interior	4392	yes
+Methionine	Defense	Cellular Processes	0.06	0.039	-1.528	0.127	0.136	NA	NA	interior	4392	yes
+Tryptophan	Energy Production	Metabolism	0.082	0.037	-2.215	0.0267	0.0333	*	NA	interior	4392	yes
+Tryptophan	Cell Cycle	Cellular Processes	0.324	0.039	-8.302	1.02e-16	3.68e-15	***	NA	interior	4392	yes
+Tryptophan	Amino Acid Transport	Metabolism	-0.141	0.043	3.278	0.00105	0.00215	**	NA	interior	4392	yes
+Tryptophan	Nucleotide Transport	Metabolism	0.269	0.042	-6.416	1.4e-10	1.83e-9	***	NA	interior	4392	yes
+Tryptophan	Carbohydrate Transport	Metabolism	0.126	0.043	-2.949	0.00319	0.00516	**	NA	interior	4392	yes
+Tryptophan	Coenzyme Transport	Metabolism	-0.189	0.041	4.631	3.64e-6	1.38e-5	***	NA	interior	4392	yes
+Tryptophan	Lipid Transport	Metabolism	0.051	0.039	-1.305	0.192	0.199	NA	NA	interior	4392	yes
+Tryptophan	Translation	Information Storage	0.647	0.05	-12.875	6.25e-38	8.990000000000001e-36	***	NA	interior	4392	yes
+Tryptophan	Transcription	Information Storage	-0.108	0.039	2.746	0.00603	0.00905	**	NA	interior	4392	yes
+Tryptophan	Replication/Repair	Information Storage	0.139	0.032	-4.321	1.55e-5	5.19e-5	***	NA	interior	4392	yes
+Tryptophan	Cell Wall	Cellular Processes	0.205	0.048	-4.251	2.12e-5	6.72e-5	***	NA	interior	4392	yes
+Tryptophan	Motility	Cellular Processes	-0.144	0.045	3.244	0.00118	0.00231	**	NA	interior	4392	yes
+Tryptophan	Posttrans. Mod	Cellular Processes	0.165	0.046	-3.614	3.01e-4	6.88e-4	***	NA	interior	4392	yes
+Tryptophan	Inorganic Ion Transport	Metabolism	-0.183	0.038	4.76	1.94e-6	8.21e-6	***	NA	interior	4392	yes
+Tryptophan	Secondary Metabolites	Metabolism	-0.254	0.046	5.586	2.33e-8	1.64e-7	***	NA	interior	4392	yes
+Tryptophan	Signal Transduction	Cellular Processes	-0.213	0.037	5.794	6.89e-9	5.67e-8	***	NA	interior	4392	yes
+Tryptophan	Intracellular Traffic	Cellular Processes	0.091	0.041	-2.215	0.0267	0.0333	*	NA	interior	4392	yes
+Tryptophan	Defense	Cellular Processes	0.129	0.041	-3.161	0.00157	0.00288	**	NA	interior	4392	yes
+Phenylalanine	Energy Production	Metabolism	-0.158	0.037	4.284	1.84e-5	6.02e-5	***	NA	interior	4392	yes
+Phenylalanine	Cell Cycle	Cellular Processes	0.176	0.038	-4.684	2.82e-6	1.13e-5	***	NA	interior	4392	yes
+Phenylalanine	Amino Acid Transport	Metabolism	-0.233	0.044	5.33	9.81e-8	6.28e-7	***	NA	interior	4392	yes
+Phenylalanine	Nucleotide Transport	Metabolism	0.208	0.041	-5.1	3.39e-7	1.71e-6	***	NA	interior	4392	yes
+Phenylalanine	Carbohydrate Transport	Metabolism	-0.107	0.041	2.575	0.01	0.0142	*	NA	interior	4392	yes
+Phenylalanine	Coenzyme Transport	Metabolism	-0.163	0.039	4.13	3.63e-5	1.04e-4	***	NA	interior	4392	yes
+Phenylalanine	Lipid Transport	Metabolism	0.058	0.039	-1.471	0.141	0.151	NA	NA	interior	4392	yes
+Phenylalanine	Translation	Information Storage	0.326	0.047	-6.966	3.26e-12	5.52e-11	***	NA	interior	4392	yes
+Phenylalanine	Transcription	Information Storage	-0.117	0.039	2.983	0.00286	0.00481	**	NA	interior	4392	yes
+Phenylalanine	Replication/Repair	Information Storage	0.145	0.032	-4.574	4.78e-6	1.79e-5	***	NA	interior	4392	yes
+Phenylalanine	Cell Wall	Cellular Processes	0.31	0.048	-6.477	9.37e-11	1.29e-9	***	NA	interior	4392	yes
+Phenylalanine	Motility	Cellular Processes	-0.109	0.042	2.587	0.00968	0.0137	*	NA	interior	4392	yes
+Phenylalanine	Posttrans. Mod	Cellular Processes	0.283	0.046	-6.176	6.59e-10	6.54e-9	***	NA	interior	4392	yes
+Phenylalanine	Inorganic Ion Transport	Metabolism	-0.18	0.038	4.772	1.83e-6	7.98e-6	***	NA	interior	4392	yes
+Phenylalanine	Secondary Metabolites	Metabolism	-0.126	0.042	2.977	0.00291	0.00487	**	NA	interior	4392	yes
+Phenylalanine	Signal Transduction	Cellular Processes	-0.181	0.036	5.061	4.18e-7	2.04e-6	***	NA	interior	4392	yes
+Phenylalanine	Intracellular Traffic	Cellular Processes	-0.061	0.04	1.529	0.126	0.136	NA	NA	interior	4392	no
+Phenylalanine	Defense	Cellular Processes	0.121	0.04	-3.041	0.00236	0.00411	**	NA	interior	4392	yes
+Tyrosine	Energy Production	Metabolism	-0.165	0.039	4.223	2.42e-5	7.25e-5	***	NA	interior	4392	yes
+Tyrosine	Cell Cycle	Cellular Processes	0.254	0.041	-6.217	5.08e-10	5.41e-9	***	NA	interior	4392	yes
+Tyrosine	Amino Acid Transport	Metabolism	-0.367	0.05	7.416	1.21e-13	2.33e-12	***	NA	interior	4392	yes
+Tyrosine	Nucleotide Transport	Metabolism	0.277	0.043	-6.378	1.79e-10	2.24e-9	***	NA	interior	4392	yes
+Tyrosine	Carbohydrate Transport	Metabolism	-0.104	0.044	2.383	0.0172	0.0224	*	NA	interior	4392	yes
+Tyrosine	Coenzyme Transport	Metabolism	-0.196	0.042	4.709	2.49e-6	1.02e-5	***	NA	interior	4392	yes
+Tyrosine	Lipid Transport	Metabolism	-0.115	0.042	2.7	0.00693	0.0102	*	NA	interior	4392	yes
+Tyrosine	Translation	Information Storage	0.446	0.052	-8.641	5.57e-18	2.29e-16	***	NA	interior	4392	yes
+Tyrosine	Transcription	Information Storage	-0.124	0.041	3.013	0.00259	0.00441	**	NA	interior	4392	yes
+Tyrosine	Replication/Repair	Information Storage	0.223	0.036	-6.273	3.53e-10	3.99e-9	***	NA	interior	4392	yes
+Tyrosine	Cell Wall	Cellular Processes	0.303	0.048	-6.346	2.22e-10	2.66e-9	***	NA	interior	4392	yes
+Tyrosine	Motility	Cellular Processes	-0.133	0.043	3.073	0.00212	0.00375	**	NA	interior	4392	no
+Tyrosine	Posttrans. Mod	Cellular Processes	0.256	0.049	-5.269	1.37e-7	8.41e-7	***	NA	interior	4392	yes
+Tyrosine	Inorganic Ion Transport	Metabolism	-0.253	0.04	6.27	3.6e-10	3.99e-9	***	NA	interior	4392	yes
+Tyrosine	Secondary Metabolites	Metabolism	-0.198	0.046	4.33	1.49e-5	5.04e-5	***	NA	interior	4392	yes
+Tyrosine	Signal Transduction	Cellular Processes	-0.22	0.039	5.663	1.48e-8	1.12e-7	***	NA	interior	4392	yes
+Tyrosine	Intracellular Traffic	Cellular Processes	0.119	0.043	-2.759	0.0058	0.00875	**	NA	interior	4392	yes
+Tyrosine	Defense	Cellular Processes	-0.091	0.04	2.269	0.0233	0.0292	*	NA	interior	4392	no
+Cysteine	Energy Production	Metabolism	-0.208	0.055	3.783	1.55e-4	3.95e-4	***	NA	interior	4392	yes
+Cysteine	Cell Cycle	Cellular Processes	0.266	0.06	-4.473	7.71e-6	2.74e-5	***	NA	interior	4392	yes
+Cysteine	Amino Acid Transport	Metabolism	-0.272	0.062	4.362	1.29e-5	4.46e-5	***	NA	interior	4392	yes
+Cysteine	Nucleotide Transport	Metabolism	0.391	0.067	-5.866	4.46e-9	3.9e-8	***	NA	interior	4392	yes
+Cysteine	Carbohydrate Transport	Metabolism	-0.127	0.061	2.094	0.0362	0.0434	*	NA	interior	4392	yes
+Cysteine	Coenzyme Transport	Metabolism	0.152	0.052	-2.947	0.00321	0.00516	**	NA	interior	4392	no
+Cysteine	Lipid Transport	Metabolism	-0.13	0.052	2.51	0.0121	0.0167	*	NA	interior	4392	yes
+Cysteine	Translation	Information Storage	0.675	0.076	-8.942	3.84e-19	2.21e-17	***	NA	interior	4392	yes
+Cysteine	Transcription	Information Storage	-0.225	0.06	3.757	1.72e-4	4.33e-4	***	NA	interior	4392	yes
+Cysteine	Replication/Repair	Information Storage	0.265	0.052	-5.06	4.19e-7	2.04e-6	***	NA	interior	4392	yes
+Cysteine	Cell Wall	Cellular Processes	0.243	0.069	-3.495	4.74e-4	0.00104	**	NA	interior	4392	yes
+Cysteine	Motility	Cellular Processes	-0.198	0.056	3.548	3.88e-4	8.66e-4	***	NA	interior	4392	yes
+Cysteine	Posttrans. Mod	Cellular Processes	0.287	0.068	-4.244	2.19e-5	6.85e-5	***	NA	interior	4392	yes
+Cysteine	Inorganic Ion Transport	Metabolism	-0.201	0.056	3.566	3.62e-4	8.15e-4	***	NA	interior	4392	yes
+Cysteine	Secondary Metabolites	Metabolism	-0.354	0.069	5.121	3.04e-7	1.56e-6	***	NA	interior	4392	yes
+Cysteine	Signal Transduction	Cellular Processes	-0.379	0.063	6.047	1.47e-9	1.37e-8	***	NA	interior	4392	yes
+Cysteine	Intracellular Traffic	Cellular Processes	0.243	0.064	-3.802	1.44e-4	3.73e-4	***	NA	interior	4392	yes
+Cysteine	Defense	Cellular Processes	-0.164	0.052	3.144	0.00167	0.00302	**	NA	interior	4392	yes
+Leucine	Energy Production	Metabolism	-0.116	0.035	3.318	9.08e-4	0.00192	**	NA	interior	4392	yes
+Leucine	Cell Cycle	Cellular Processes	0.175	0.035	-5.038	4.71e-7	2.2e-6	***	NA	interior	4392	yes
+Leucine	Amino Acid Transport	Metabolism	-0.151	0.041	3.668	2.44e-4	5.86e-4	***	NA	interior	4392	yes
+Leucine	Nucleotide Transport	Metabolism	0.201	0.038	-5.322	1.03e-7	6.42e-7	***	NA	interior	4392	yes
+Leucine	Carbohydrate Transport	Metabolism	-0.098	0.04	2.469	0.0135	0.0184	*	NA	interior	4392	yes
+Leucine	Coenzyme Transport	Metabolism	-0.18	0.038	4.76	1.94e-6	8.21e-6	***	NA	interior	4392	yes
+Leucine	Lipid Transport	Metabolism	-0.042	0.038	1.111	0.266	0.271	NA	NA	interior	4392	yes
+Leucine	Translation	Information Storage	0.331	0.044	-7.52	5.47e-14	1.12e-12	***	NA	interior	4392	yes
+Leucine	Transcription	Information Storage	0.052	0.036	-1.458	0.145	0.154	NA	NA	interior	4392	no
+Leucine	Replication/Repair	Information Storage	0.142	0.03	-4.744	2.1e-6	8.75e-6	***	NA	interior	4392	yes
+Leucine	Cell Wall	Cellular Processes	0.169	0.045	-3.756	1.73e-4	4.33e-4	***	NA	interior	4392	yes
+Leucine	Motility	Cellular Processes	-0.076	0.04	1.899	0.0576	0.0661	NA	NA	interior	4392	yes
+Leucine	Posttrans. Mod	Cellular Processes	0.214	0.043	-4.928	8.3e-7	3.74e-6	***	NA	interior	4392	yes
+Leucine	Inorganic Ion Transport	Metabolism	-0.143	0.036	4.008	6.13e-5	1.67e-4	***	NA	interior	4392	yes
+Leucine	Secondary Metabolites	Metabolism	-0.126	0.04	3.137	0.00171	0.00307	**	NA	interior	4392	yes
+Leucine	Signal Transduction	Cellular Processes	-0.156	0.033	4.665	3.08e-6	1.22e-5	***	NA	interior	4392	yes
+Leucine	Intracellular Traffic	Cellular Processes	0.085	0.039	-2.191	0.0285	0.0344	*	NA	interior	4392	yes
+Leucine	Defense	Cellular Processes	0.084	0.037	-2.285	0.0223	0.0283	*	NA	interior	4392	yes
+Histidine	Energy Production	Metabolism	-0.068	0.037	1.869	0.0616	0.0702	NA	NA	interior	4392	yes
+Histidine	Cell Cycle	Cellular Processes	0.127	0.037	-3.432	6e-4	0.00128	**	NA	interior	4392	yes
+Histidine	Amino Acid Transport	Metabolism	-0.12	0.043	2.799	0.00512	0.00786	**	NA	interior	4392	yes
+Histidine	Nucleotide Transport	Metabolism	0.174	0.041	-4.253	2.11e-5	6.72e-5	***	NA	interior	4392	yes
+Histidine	Carbohydrate Transport	Metabolism	-0.082	0.042	1.946	0.0517	0.0598	NA	NA	interior	4392	yes
+Histidine	Coenzyme Transport	Metabolism	-0.092	0.039	2.333	0.0196	0.0251	*	NA	interior	4392	yes
+Histidine	Lipid Transport	Metabolism	0.053	0.039	-1.343	0.179	0.188	NA	NA	interior	4392	yes
+Histidine	Translation	Information Storage	0.417	0.048	-8.651	5.1e-18	2.29e-16	***	NA	interior	4392	yes
+Histidine	Transcription	Information Storage	-0.108	0.04	2.728	0.00638	0.00952	**	NA	interior	4392	yes
+Histidine	Replication/Repair	Information Storage	0.113	0.031	-3.597	3.22e-4	7.31e-4	***	NA	interior	4392	yes
+Histidine	Cell Wall	Cellular Processes	0.201	0.047	-4.23	2.33e-5	7.07e-5	***	NA	interior	4392	yes
+Histidine	Motility	Cellular Processes	-0.118	0.044	2.7	0.00694	0.0102	*	NA	interior	4392	yes
+Histidine	Posttrans. Mod	Cellular Processes	0.263	0.046	-5.666	1.46e-8	1.12e-7	***	NA	interior	4392	yes
+Histidine	Inorganic Ion Transport	Metabolism	-0.104	0.038	2.77	0.0056	0.00849	**	NA	interior	4392	yes
+Histidine	Secondary Metabolites	Metabolism	-0.076	0.042	1.796	0.0725	0.0809	NA	NA	interior	4392	yes
+Histidine	Signal Transduction	Cellular Processes	-0.158	0.036	4.363	1.29e-5	4.46e-5	***	NA	interior	4392	yes
+Histidine	Intracellular Traffic	Cellular Processes	0.139	0.042	-3.311	0.00093000000000000005	0.00194	**	NA	interior	4392	yes
+Histidine	Defense	Cellular Processes	0.052	0.039	-1.338	0.181	0.189	NA	NA	interior	4392	yes
+Proline	Energy Production	Metabolism	-0.102	0.038	2.661	0.00779	0.0113	*	NA	interior	4392	yes
+Proline	Cell Cycle	Cellular Processes	0.185	0.041	-4.521	6.15e-6	2.24e-5	***	NA	interior	4392	yes
+Proline	Amino Acid Transport	Metabolism	-0.131	0.044	2.948	0.0032	0.00516	**	NA	interior	4392	yes
+Proline	Nucleotide Transport	Metabolism	0.394	0.048	-8.176	2.92e-16	7.65e-15	***	NA	interior	4392	yes
+Proline	Carbohydrate Transport	Metabolism	-0.144	0.044	3.251	0.00115	0.00228	**	NA	interior	4392	yes
+Proline	Coenzyme Transport	Metabolism	-0.144	0.041	3.507	4.53e-4	9.96e-4	***	NA	interior	4392	yes
+Proline	Lipid Transport	Metabolism	0.074	0.043	-1.746	0.0809	0.0896	NA	NA	interior	4392	yes
+Proline	Translation	Information Storage	0.567	0.053	-10.623	2.34e-26	2.24e-24	***	NA	interior	4392	yes
+Proline	Transcription	Information Storage	-0.201	0.043	4.662	3.14e-6	1.22e-5	***	NA	interior	4392	yes
+Proline	Replication/Repair	Information Storage	0.145	0.034	-4.235	2.29e-5	7.01e-5	***	NA	interior	4392	yes
+Proline	Cell Wall	Cellular Processes	0.249	0.049	-5.057	4.26e-7	2.04e-6	***	NA	interior	4392	yes
+Proline	Motility	Cellular Processes	-0.206	0.046	4.475	7.62e-6	2.74e-5	***	NA	interior	4392	yes
+Proline	Posttrans. Mod	Cellular Processes	0.396	0.05	-7.995	1.29e-15	2.86e-14	***	NA	interior	4392	yes
+Proline	Inorganic Ion Transport	Metabolism	-0.148	0.04	3.721	1.98e-4	4.84e-4	***	NA	interior	4392	yes
+Proline	Secondary Metabolites	Metabolism	-0.138	0.045	3.066	0.00217	0.00381	**	NA	interior	4392	yes
+Proline	Signal Transduction	Cellular Processes	-0.289	0.042	6.926	4.32e-12	6.9e-11	***	NA	interior	4392	yes
+Proline	Intracellular Traffic	Cellular Processes	0.143	0.044	-3.257	0.00113	0.00227	**	NA	interior	4392	yes
+Proline	Defense	Cellular Processes	0.137	0.044	-3.149	0.00164	0.00299	**	NA	interior	4392	yes
+Asparagine	Energy Production	Metabolism	-0.139	0.069	2.028	0.0425	0.0499	*	NA	interior	4392	no
+Asparagine	Cell Cycle	Cellular Processes	0.177	0.074	-2.392	0.0168	0.0221	*	NA	interior	4392	yes
+Asparagine	Amino Acid Transport	Metabolism	-0.231	0.077	2.996	0.00274	0.00464	**	NA	interior	4392	yes
+Asparagine	Nucleotide Transport	Metabolism	0.379	0.073	-5.181	2.2e-7	1.24e-6	***	NA	interior	4392	yes
+Asparagine	Carbohydrate Transport	Metabolism	-0.184	0.083	2.21	0.0271	0.0337	*	NA	interior	4392	yes
+Asparagine	Coenzyme Transport	Metabolism	0.204	0.075	-2.722	0.00648	0.00962	**	NA	interior	4392	yes
+Asparagine	Lipid Transport	Metabolism	0.116	0.081	-1.436	0.151	0.16	NA	NA	interior	4392	no
+Asparagine	Translation	Information Storage	0.399	0.069	-5.776	7.65e-9	6.12e-8	***	NA	interior	4392	yes
+Asparagine	Transcription	Information Storage	-0.158	0.08	1.975	0.0483	0.0561	NA	NA	interior	4392	yes
+Asparagine	Replication/Repair	Information Storage	0.185	0.063	-2.964	0.00304	0.00503	**	NA	interior	4392	yes
+Asparagine	Cell Wall	Cellular Processes	-0.123	0.078	1.582	0.114	0.124	NA	NA	interior	4392	no
+Asparagine	Motility	Cellular Processes	-0.156	0.071	2.197	0.028	0.0343	*	NA	interior	4392	yes
+Asparagine	Posttrans. Mod	Cellular Processes	0.341	0.081	-4.209	2.56e-5	7.61e-5	***	NA	interior	4392	yes
+Asparagine	Inorganic Ion Transport	Metabolism	-0.169	0.073	2.307	0.0211	0.0269	*	NA	interior	4392	yes
+Asparagine	Secondary Metabolites	Metabolism	-0.248	0.068	3.634	2.79e-4	6.44e-4	***	NA	interior	4392	yes
+Asparagine	Signal Transduction	Cellular Processes	-0.267	0.067	3.996	6.43e-5	1.73e-4	***	NA	interior	4392	yes
+Asparagine	Intracellular Traffic	Cellular Processes	0.205	0.077	-2.649	0.00808	0.0116	*	NA	interior	4392	yes
+Asparagine	Defense	Cellular Processes	-0.179	0.067	2.695	0.00703	0.0103	*	NA	interior	4392	yes
+Valine	Energy Production	Metabolism	-0.094	0.039	2.383	0.0172	0.0224	*	NA	interior	4392	yes
+Valine	Cell Cycle	Cellular Processes	0.132	0.04	-3.309	9.36e-4	0.00194	**	NA	interior	4392	yes
+Valine	Amino Acid Transport	Metabolism	-0.311	0.05	6.182	6.33e-10	6.51e-9	***	NA	interior	4392	yes
+Valine	Nucleotide Transport	Metabolism	0.195	0.045	-4.315	1.6e-5	5.29e-5	***	NA	interior	4392	yes
+Valine	Carbohydrate Transport	Metabolism	-0.073	0.044	1.631	0.103	0.113	NA	NA	interior	4392	yes
+Valine	Coenzyme Transport	Metabolism	0.037	0.04	-0.923	0.356	0.357	NA	NA	interior	4392	no
+Valine	Lipid Transport	Metabolism	0.03	0.042	-0.717	0.473	0.473	NA	NA	interior	4392	no
+Valine	Translation	Information Storage	0.295	0.051	-5.805	6.43e-9	5.45e-8	***	NA	interior	4392	yes
+Valine	Transcription	Information Storage	-0.114	0.043	2.672	0.00755	0.011	*	NA	interior	4392	yes
+Valine	Replication/Repair	Information Storage	0.081	0.033	-2.453	0.0142	0.0191	*	NA	interior	4392	yes
+Valine	Cell Wall	Cellular Processes	0.211	0.051	-4.178	2.94e-5	8.55e-5	***	NA	interior	4392	yes
+Valine	Motility	Cellular Processes	-0.069	0.044	1.557	0.12	0.13	NA	NA	interior	4392	yes
+Valine	Posttrans. Mod	Cellular Processes	0.22	0.048	-4.559	5.14e-6	1.9e-5	***	NA	interior	4392	yes
+Valine	Inorganic Ion Transport	Metabolism	-0.149	0.04	3.691	2.23e-4	5.41e-4	***	NA	interior	4392	yes
+Valine	Secondary Metabolites	Metabolism	-0.08	0.044	1.809	0.0705	0.079	NA	NA	interior	4392	yes
+Valine	Signal Transduction	Cellular Processes	-0.126	0.039	3.239	0.0012	0.00232	**	NA	interior	4392	yes
+Valine	Intracellular Traffic	Cellular Processes	0.105	0.044	-2.392	0.0168	0.0221	*	NA	interior	4392	yes
+Valine	Defense	Cellular Processes	-0.042	0.04	1.031	0.302	0.306	NA	NA	interior	4392	yes
+Threonine	Energy Production	Metabolism	-0.08	0.035	2.279	0.0227	0.0287	*	NA	interior	4392	yes
+Threonine	Cell Cycle	Cellular Processes	0.112	0.035	-3.202	0.00136	0.00255	**	NA	interior	4392	yes
+Threonine	Amino Acid Transport	Metabolism	-0.158	0.042	3.784	1.55e-4	3.95e-4	***	NA	interior	4392	yes
+Threonine	Nucleotide Transport	Metabolism	0.126	0.039	-3.264	0.0011	0.00223	**	NA	interior	4392	yes
+Threonine	Carbohydrate Transport	Metabolism	-0.084	0.04	2.086	0.037	0.044	*	NA	interior	4392	yes
+Threonine	Coenzyme Transport	Metabolism	-0.08	0.038	2.127	0.0334	0.0402	*	NA	interior	4392	no
+Threonine	Lipid Transport	Metabolism	-0.049	0.039	1.269	0.205	0.21	NA	NA	interior	4392	yes
+Threonine	Translation	Information Storage	0.244	0.044	-5.601	2.14e-8	1.54e-7	***	NA	interior	4392	yes
+Threonine	Transcription	Information Storage	-0.122	0.038	3.222	0.00127	0.00242	**	NA	interior	4392	yes
+Threonine	Replication/Repair	Information Storage	0.087	0.029	-2.969	0.00299	0.00498	**	NA	interior	4392	yes
+Threonine	Cell Wall	Cellular Processes	0.129	0.045	-2.831	0.00464	0.00719	**	NA	interior	4392	yes
+Threonine	Motility	Cellular Processes	0.052	0.04	-1.304	0.192	0.199	NA	NA	interior	4392	no
+Threonine	Posttrans. Mod	Cellular Processes	0.23	0.045	-5.172	2.32e-7	1.26e-6	***	NA	interior	4392	yes
+Threonine	Inorganic Ion Transport	Metabolism	-0.112	0.036	3.102	0.00192	0.00342	**	NA	interior	4392	yes
+Threonine	Secondary Metabolites	Metabolism	-0.102	0.041	2.495	0.0126	0.0172	*	NA	interior	4392	yes
+Threonine	Signal Transduction	Cellular Processes	-0.145	0.034	4.242	2.21e-5	6.85e-5	***	NA	interior	4392	yes
+Threonine	Intracellular Traffic	Cellular Processes	0.088	0.04	-2.201	0.0277	0.0341	*	NA	interior	4392	yes
+Threonine	Defense	Cellular Processes	0.095	0.038	-2.498	0.0125	0.0171	*	NA	interior	4392	yes
+Glutamine	Energy Production	Metabolism	-0.152	0.053	2.891	0.00384	0.00607	**	NA	interior	4392	yes
+Glutamine	Cell Cycle	Cellular Processes	0.117	0.048	-2.465	0.0137	0.0185	*	NA	interior	4392	yes
+Glutamine	Amino Acid Transport	Metabolism	-0.157	0.054	2.938	0.0033	0.00528	**	NA	interior	4392	yes
+Glutamine	Nucleotide Transport	Metabolism	0.187	0.058	-3.193	0.00141	0.00261	**	NA	interior	4392	yes
+Glutamine	Carbohydrate Transport	Metabolism	-0.085	0.049	1.744	0.0812	0.0896	NA	NA	interior	4392	yes
+Glutamine	Coenzyme Transport	Metabolism	0.078	0.031	-2.5	0.0124	0.0171	*	NA	interior	4392	yes
+Glutamine	Lipid Transport	Metabolism	0.056	0.045	-1.259	0.208	0.213	NA	NA	interior	4392	no
+Glutamine	Translation	Information Storage	0.987	0.073	-13.485	1.91e-41	5.4999999999999995e-39	***	NA	interior	4392	yes
+Glutamine	Transcription	Information Storage	-0.131	0.045	2.889	0.00386	0.00608	**	NA	interior	4392	yes
+Glutamine	Replication/Repair	Information Storage	-0.053	0.026	2.003	0.0452	0.0527	NA	NA	interior	4392	no
+Glutamine	Cell Wall	Cellular Processes	0.139	0.058	-2.379	0.0174	0.0225	*	NA	interior	4392	yes
+Glutamine	Motility	Cellular Processes	0.109	0.05	-2.195	0.0281	0.0343	*	NA	interior	4392	no
+Glutamine	Posttrans. Mod	Cellular Processes	0.207	0.064	-3.216	0.0013	0.00245	**	NA	interior	4392	yes
+Glutamine	Inorganic Ion Transport	Metabolism	-0.135	0.048	2.799	0.00513	0.00786	**	NA	interior	4392	no
+Glutamine	Secondary Metabolites	Metabolism	-0.095	0.051	1.852	0.064	0.0725	NA	NA	interior	4392	yes
+Glutamine	Signal Transduction	Cellular Processes	-0.212	0.055	3.862	1.13e-4	2.98e-4	***	NA	interior	4392	yes
+Glutamine	Intracellular Traffic	Cellular Processes	0.188	0.062	-3.031	0.00244	0.00418	**	NA	interior	4392	yes
+Glutamine	Defense	Cellular Processes	-0.142	0.046	3.124	0.00178	0.00319	**	NA	interior	4392	yes

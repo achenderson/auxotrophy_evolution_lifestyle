@@ -1,0 +1,17 @@
+Amino acid	n	n auxotrophic	<ce><94>AIC environment only (vs null)	<ce><94>AIC environment given COGs	<ce><94><ce><94>AIC environment (given COGs <e2><88><92> only)	<ce><94>AIC COGs only (vs null)	<ce><94>AIC COGs given environment	<ce><94>AIC full (vs null)	All four fits interior
+Glutamine	2840	194	86.08	8.79	-77.29	120.95	43.66	129.74	TRUE
+Proline	2840	892	74.27	4.57	-69.7	251.35	181.66	255.92	TRUE
+Leucine	2840	835	56.21	-6.94	-63.15	255.06	191.91	248.12	TRUE
+Tyrosine	2840	764	59.52	-1.14	-60.66	154.97	94.31	153.83	TRUE
+Lysine	2840	276	54.84	-0.66	-55.49	100.17	44.68	99.52	TRUE
+Histidine	2840	903	53.43	-1.44	-54.87	171.55	116.68	170.12	TRUE
+Phenylalanine	2840	820	60.29	5.92	-54.36	153.36	99	159.28	TRUE
+Arginine	2840	727	48.99	-3.76	-52.75	231.68	178.93	227.92	TRUE
+Tryptophan	2840	1143	53.47	9.81	-43.66	265.6	221.94	275.41	TRUE
+Cysteine	2840	344	46.47	4.96	-41.51	109.66	68.15	114.62	TRUE
+Methionine	2840	971	28.22	-7.78	-36.01	160.21	124.21	152.43	TRUE
+Threonine	2840	853	34.22	0.12	-34.09	143.63	109.53	143.75	TRUE
+Asparagine	2840	248	50.65	17.26	-33.39	30.01	-3.38	47.27	TRUE
+Isoleucine	2840	930	23.67	-3.69	-27.35	281.31	253.95	277.62	TRUE
+Serine	2840	253	21.12	-4.98	-26.1	59.04	32.94	54.06	TRUE
+Valine	2840	875	17.71	-0.12	-17.83	150.96	133.13	150.84	TRUE

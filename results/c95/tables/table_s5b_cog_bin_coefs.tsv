@@ -1,0 +1,127 @@
+COG category	COG ID	Bin	Estimate (pp)	Std. error (pp)	P adj (BH)	Sig
+Energy Production	cog_C	1-2	-0.0172	0.0412	0.741	
+Energy Production	cog_C	3-4	0.0164	0.0669	0.845	
+Energy Production	cog_C	5-6	-0.0051	0.0871	0.968	
+Energy Production	cog_C	7-8	0.0501	0.0964	0.678	
+Energy Production	cog_C	9-10	0.1203	0.099	0.295	
+Energy Production	cog_C	11-12	0.1221	0.0972	0.283	
+Energy Production	cog_C	13-14	-0.1031	0.1018	0.381	
+Cell Cycle	cog_D	1-2	0.0742	0.0142	6.39e-7	***
+Cell Cycle	cog_D	3-4	0.1146	0.0222	8.42e-7	***
+Cell Cycle	cog_D	5-6	0.1572	0.0291	2.71e-7	***
+Cell Cycle	cog_D	7-8	0.1585	0.0313	1.34e-6	***
+Cell Cycle	cog_D	9-10	0.2371	0.0318	7.77e-13	***
+Cell Cycle	cog_D	11-12	0.2649	0.0308	1.17e-16	***
+Cell Cycle	cog_D	13-14	0.286	0.0342	7.2e-16	***
+Amino Acid Transport	cog_E	1-2	-0.0509	0.0438	0.31	
+Amino Acid Transport	cog_E	3-4	-0.0529	0.0711	0.523	
+Amino Acid Transport	cog_E	5-6	-0.2272	0.0926	0.0248	*
+Amino Acid Transport	cog_E	7-8	-0.6709	0.1024	3.41e-10	***
+Amino Acid Transport	cog_E	9-10	-0.9219	0.1052	3.28e-17	***
+Amino Acid Transport	cog_E	11-12	-0.9745	0.1031	9.54e-20	***
+Amino Acid Transport	cog_E	13-14	-0.8379	0.1083	9.97e-14	***
+Nucleotide Transport	cog_F	1-2	0.095	0.0212	2.05e-5	***
+Nucleotide Transport	cog_F	3-4	0.1423	0.0339	6.63e-5	***
+Nucleotide Transport	cog_F	5-6	0.2428	0.0443	1.92e-7	***
+Nucleotide Transport	cog_F	7-8	0.3167	0.0485	3.81e-10	***
+Nucleotide Transport	cog_F	9-10	0.3931	0.0496	2.56e-14	***
+Nucleotide Transport	cog_F	11-12	0.5472	0.0484	1.07e-27	***
+Nucleotide Transport	cog_F	13-14	0.3306	0.052	1.16e-9	***
+Carbohydrate Transport	cog_G	1-2	-0.0711	0.0568	0.283	
+Carbohydrate Transport	cog_G	3-4	-0.1163	0.0919	0.282	
+Carbohydrate Transport	cog_G	5-6	-0.5054	0.1197	6.01e-5	***
+Carbohydrate Transport	cog_G	7-8	-0.7668	0.1322	3.07e-8	***
+Carbohydrate Transport	cog_G	9-10	-1.1794	0.1357	5.86e-17	***
+Carbohydrate Transport	cog_G	11-12	-0.9518	0.133	6.34e-12	***
+Carbohydrate Transport	cog_G	13-14	-0.6846	0.1402	3.16e-6	***
+Coenzyme Transport	cog_H	1-2	0.0637	0.0293	0.0485	*
+Coenzyme Transport	cog_H	3-4	0.0784	0.0467	0.137	
+Coenzyme Transport	cog_H	5-6	0.0254	0.0611	0.741	
+Coenzyme Transport	cog_H	7-8	-0.0791	0.0666	0.303	
+Coenzyme Transport	cog_H	9-10	0.0476	0.0681	0.55	
+Coenzyme Transport	cog_H	11-12	0.089	0.0664	0.258	
+Coenzyme Transport	cog_H	13-14	-0.0236	0.0717	0.793	
+Lipid Transport	cog_I	1-2	-0.0098	0.0332	0.814	
+Lipid Transport	cog_I	3-4	-0.022	0.0537	0.741	
+Lipid Transport	cog_I	5-6	0.0523	0.07	0.523	
+Lipid Transport	cog_I	7-8	0.0094	0.0772	0.925	
+Lipid Transport	cog_I	9-10	0.0655	0.0793	0.486	
+Lipid Transport	cog_I	11-12	0.1014	0.0777	0.268	
+Lipid Transport	cog_I	13-14	0.0035	0.0819	0.973	
+Translation	cog_J	1-2	0.2629	0.0482	2.15e-7	***
+Translation	cog_J	3-4	0.5307	0.0786	9.7e-11	***
+Translation	cog_J	5-6	0.8842	0.1022	7.55e-17	***
+Translation	cog_J	7-8	1.0557	0.1134	3.1e-19	***
+Translation	cog_J	9-10	1.4717	0.1166	2.8599999999999997e-34	***
+Translation	cog_J	11-12	1.876	0.1146	2.2599999999999997e-56	***
+Translation	cog_J	13-14	1.573	0.1194	4.64e-37	***
+Transcription	cog_K	1-2	-0.1692	0.0532	0.00284	**
+Transcription	cog_K	3-4	-0.4077	0.0826	2.46e-6	***
+Transcription	cog_K	5-6	-0.6816	0.1085	1.78e-9	***
+Transcription	cog_K	7-8	-0.7206	0.1161	2.81e-9	***
+Transcription	cog_K	9-10	-0.8273	0.1179	1.62e-11	***
+Transcription	cog_K	11-12	-1.1524	0.1142	2.34e-22	***
+Transcription	cog_K	13-14	-0.6177	0.1274	3.7e-6	***
+Replication/Repair	cog_L	1-2	0.0281	0.0671	0.741	
+Replication/Repair	cog_L	3-4	0.0149	0.1013	0.912	
+Replication/Repair	cog_L	5-6	0.2279	0.1335	0.131	
+Replication/Repair	cog_L	7-8	0.3542	0.14	0.0206	*
+Replication/Repair	cog_L	9-10	0.5367	0.1403	3.01e-4	***
+Replication/Repair	cog_L	11-12	0.6724	0.1345	1.86e-6	***
+Replication/Repair	cog_L	13-14	0.6907	0.1549	2.14e-5	***
+Cell Wall	cog_M	1-2	0.015	0.0431	0.784	
+Cell Wall	cog_M	3-4	0.1952	0.0682	0.00791	**
+Cell Wall	cog_M	5-6	0.456	0.0893	1.13e-6	***
+Cell Wall	cog_M	7-8	0.5161	0.097	4.03e-7	***
+Cell Wall	cog_M	9-10	0.5312	0.0991	3.31e-7	***
+Cell Wall	cog_M	11-12	0.4341	0.0964	1.83e-5	***
+Cell Wall	cog_M	13-14	0.3399	0.1049	0.00237	**
+Motility	cog_N	1-2	-0.0438	0.0376	0.31	
+Motility	cog_N	3-4	-0.1021	0.0599	0.131	
+Motility	cog_N	5-6	-0.0854	0.0784	0.344	
+Motility	cog_N	7-8	0.0205	0.0856	0.845	
+Motility	cog_N	9-10	-0.1144	0.0876	0.268	
+Motility	cog_N	11-12	-0.0741	0.0854	0.463	
+Motility	cog_N	13-14	-0.0742	0.092	0.495	
+Posttrans. Mod.	cog_O	1-2	0.0278	0.0218	0.281	
+Posttrans. Mod.	cog_O	3-4	0.0664	0.034	0.0814	
+Posttrans. Mod.	cog_O	5-6	0.1564	0.0447	9.63e-4	***
+Posttrans. Mod.	cog_O	7-8	0.2949	0.0479	3.78e-9	***
+Posttrans. Mod.	cog_O	9-10	0.4419	0.0487	2.51e-18	***
+Posttrans. Mod.	cog_O	11-12	0.4815	0.0473	1.07e-22	***
+Posttrans. Mod.	cog_O	13-14	0.359	0.0525	5.36e-11	***
+Inorganic Ion Transport	cog_P	1-2	-0.07	0.0387	0.108	
+Inorganic Ion Transport	cog_P	3-4	-0.153	0.0622	0.0248	*
+Inorganic Ion Transport	cog_P	5-6	-0.2779	0.0812	0.00127	**
+Inorganic Ion Transport	cog_P	7-8	-0.2394	0.0893	0.0134	*
+Inorganic Ion Transport	cog_P	9-10	-0.336	0.0916	5.35e-4	***
+Inorganic Ion Transport	cog_P	11-12	-0.4492	0.0895	1.7e-6	***
+Inorganic Ion Transport	cog_P	13-14	-0.3563	0.0952	4.12e-4	***
+Secondary Metabolites	cog_Q	1-2	-0.0629	0.0279	0.0414	*
+Secondary Metabolites	cog_Q	3-4	-0.0463	0.0449	0.374	
+Secondary Metabolites	cog_Q	5-6	-0.0696	0.0586	0.303	
+Secondary Metabolites	cog_Q	7-8	-0.1539	0.0645	0.0296	*
+Secondary Metabolites	cog_Q	9-10	-0.263	0.0662	1.68e-4	***
+Secondary Metabolites	cog_Q	11-12	-0.3331	0.0647	9.49e-7	***
+Secondary Metabolites	cog_Q	13-14	-0.2533	0.0687	5.08e-4	***
+Signal Transduction	cog_T	1-2	-0.0741	0.0596	0.283	
+Signal Transduction	cog_T	3-4	-0.2121	0.0971	0.0479	*
+Signal Transduction	cog_T	5-6	-0.2406	0.1262	0.0883	
+Signal Transduction	cog_T	7-8	-0.394	0.14	0.00911	**
+Signal Transduction	cog_T	9-10	-0.6229	0.144	3.82e-5	***
+Signal Transduction	cog_T	11-12	-1.0455	0.1415	1.24e-12	***
+Signal Transduction	cog_T	13-14	-0.7064	0.1475	4.76e-6	***
+Intracellular Traffic	cog_U	1-2	0	0.03	0.999	
+Intracellular Traffic	cog_U	3-4	0.0443	0.0459	0.405	
+Intracellular Traffic	cog_U	5-6	0.1165	0.0605	0.0852	
+Intracellular Traffic	cog_U	7-8	0.2956	0.064	1.07e-5	***
+Intracellular Traffic	cog_U	9-10	0.3125	0.0646	3.75e-6	***
+Intracellular Traffic	cog_U	11-12	0.2217	0.0623	8.01e-4	***
+Intracellular Traffic	cog_U	13-14	0.2324	0.0707	0.00204	**
+Defense	cog_V	1-2	-0.0669	0.0221	0.00467	**
+Defense	cog_V	3-4	-0.1203	0.0343	9.63e-4	***
+Defense	cog_V	5-6	-0.0998	0.0451	0.0454	*
+Defense	cog_V	7-8	-0.0365	0.0484	0.523	
+Defense	cog_V	9-10	-0.1071	0.0491	0.0479	*
+Defense	cog_V	11-12	-0.0814	0.0476	0.131	
+Defense	cog_V	13-14	-0.084	0.053	0.164	

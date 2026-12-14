@@ -1,0 +1,3 @@
+removal_set	n_pairs	pearson_r	mean_abs_delta	max_abs_delta	sign_flips	sig_full	sig_reduced	sig_lost	sig_gained	sig_flip_among_sig	dAIC_env_pos_full	dAIC_env_pos_reduced	hl_pearson_r	hl_mean_abs_pct_change
+old_list	63	0.9901022371436001	0.053699743518992704	0.298889672980432	0	47	46	1	0	0	16	16	0.9954694627230849	3.555098632203078
+extended	63	0.9853581679860264	0.06623763451638624	0.41586545135363046	1	47	46	3	2	1	16	16	0.896592257651419	12.186532500977455

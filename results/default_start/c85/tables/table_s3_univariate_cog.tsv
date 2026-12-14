@@ -1,0 +1,289 @@
+Amino acid	COG category	COG class	Log-odds (per 1 SD)	Std. error	Z value	P value	P adj (BH)	Sig	Convergence warning	Convergence verdict	n
+Lysine	Energy Production	Metabolism	-0.102	0.032	3.205	0.00135	0.00174	**		interior	6754
+Lysine	Cell Cycle	Cellular Processes	0.109	0.033	-3.299	9.71e-4	0.00129	**		interior	6754
+Lysine	Amino Acid Transport	Metabolism	-0.124	0.037	3.365	7.65e-4	0.00103	**		interior	6754
+Lysine	Nucleotide Transport	Metabolism	0.197	0.041	-4.747	2.07e-6	4.8e-6	***		interior	6754
+Lysine	Carbohydrate Transport	Metabolism	0.05	0.034	-1.438	0.151	0.156			interior	6754
+Lysine	Coenzyme Transport	Metabolism	-0.114	0.031	3.642	2.7e-4	4.01e-4	***		interior	6754
+Lysine	Lipid Transport	Metabolism	-0.083	0.034	2.452	0.0142	0.0163	*		interior	6754
+Lysine	Translation	Information Storage	0.384	0.054	-7.169	7.56e-13	4.73e-12	***		interior	6754
+Lysine	Transcription	Information Storage	0.054	0.032	-1.678	0.0934	0.0975			interior	6754
+Lysine	Replication/Repair	Information Storage	0.137	0.031	-4.403	1.07e-5	2.09e-5	***		interior	6754
+Lysine	Cell Wall	Cellular Processes	0.121	0.034	-3.524	4.25e-4	6.02e-4	***		interior	6754
+Lysine	Motility	Cellular Processes	0.051	0.028	-1.808	0.0706	0.0745			interior	6754
+Lysine	Posttrans. Mod	Cellular Processes	0.166	0.035	-4.676	2.93e-6	6.5e-6	***		interior	6754
+Lysine	Inorganic Ion Transport	Metabolism	-0.101	0.029	3.443	5.76e-4	7.98e-4	***		interior	6754
+Lysine	Secondary Metabolites	Metabolism	-0.116	0.037	3.097	0.00196	0.00247	**		interior	6754
+Lysine	Signal Transduction	Cellular Processes	-0.159	0.037	4.275	1.91e-5	3.6e-5	***		interior	6754
+Lysine	Intracellular Traffic	Cellular Processes	0.079	0.035	-2.245	0.0247	0.0273	*		interior	6754
+Lysine	Defense	Cellular Processes	-0.059	0.03	1.964	0.0496	0.0529			interior	6754
+Isoleucine	Energy Production	Metabolism	-0.132	0.031	4.251	2.12e-5	3.9e-5	***		interior	6754
+Isoleucine	Cell Cycle	Cellular Processes	0.199	0.031	-6.367	1.93e-10	9.09e-10	***		interior	6754
+Isoleucine	Amino Acid Transport	Metabolism	-0.473	0.043	11.105	1.19e-28	1.1400000000000001e-26	***		interior	6754
+Isoleucine	Nucleotide Transport	Metabolism	0.227	0.034	-6.619	3.63e-11	1.94e-10	***		interior	6754
+Isoleucine	Carbohydrate Transport	Metabolism	-0.106	0.034	3.123	0.00179	0.00227	**		interior	6754
+Isoleucine	Coenzyme Transport	Metabolism	-0.161	0.033	4.918	8.73e-7	2.19e-6	***		interior	6754
+Isoleucine	Lipid Transport	Metabolism	0.052	0.033	-1.579	0.114	0.119			interior	6754
+Isoleucine	Translation	Information Storage	0.359	0.038	-9.434	3.94e-21	7.5599999999999994e-20	***		interior	6754
+Isoleucine	Transcription	Information Storage	-0.154	0.033	4.669	3.03e-6	6.65e-6	***		interior	6754
+Isoleucine	Replication/Repair	Information Storage	0.128	0.027	-4.708	2.51e-6	5.64e-6	***		interior	6754
+Isoleucine	Cell Wall	Cellular Processes	0.269	0.039	-6.942	3.88e-12	2.23e-11	***		interior	6754
+Isoleucine	Motility	Cellular Processes	-0.088	0.029	2.987	0.00282	0.00346	**		interior	6754
+Isoleucine	Posttrans. Mod	Cellular Processes	0.269	0.037	-7.285	3.23e-13	2.11e-12	***		interior	6754
+Isoleucine	Inorganic Ion Transport	Metabolism	0.031	0.027	-1.143	0.253	0.258		btol limit reached	interior	6754
+Isoleucine	Secondary Metabolites	Metabolism	-0.153	0.036	4.283	1.84e-5	3.49e-5	***		interior	6754
+Isoleucine	Signal Transduction	Cellular Processes	-0.153	0.032	4.86	1.17e-6	2.89e-6	***		interior	6754
+Isoleucine	Intracellular Traffic	Cellular Processes	0.181	0.036	-5.088	3.61e-7	9.55e-7	***		interior	6754
+Isoleucine	Defense	Cellular Processes	0.084	0.032	-2.632	0.00848	0.00985	**		interior	6754
+Arginine	Energy Production	Metabolism	-0.131	0.029	4.55	5.37e-6	1.11e-5	***		interior	6754
+Arginine	Cell Cycle	Cellular Processes	0.126	0.03	-4.26	2.04e-5	3.8e-5	***		interior	6754
+Arginine	Amino Acid Transport	Metabolism	-0.163	0.035	4.715	2.41e-6	5.47e-6	***		interior	6754
+Arginine	Nucleotide Transport	Metabolism	0.203	0.033	-6.077	1.22e-9	4.95e-9	***		interior	6754
+Arginine	Carbohydrate Transport	Metabolism	-0.04	0.031	1.314	0.189	0.193			interior	6754
+Arginine	Coenzyme Transport	Metabolism	-0.089	0.029	3.087	0.00202	0.00253	**		interior	6754
+Arginine	Lipid Transport	Metabolism	-0.071	0.031	2.284	0.0224	0.0249	*		interior	6754
+Arginine	Translation	Information Storage	0.338	0.039	-8.729	2.57e-18	3.22e-17	***		interior	6754
+Arginine	Transcription	Information Storage	-0.066	0.03	2.229	0.0258	0.0284	*		interior	6754
+Arginine	Replication/Repair	Information Storage	0.142	0.026	-5.521	3.37e-8	1.09e-7	***		interior	6754
+Arginine	Cell Wall	Cellular Processes	0.214	0.036	-5.972	2.34e-9	8.99e-9	***		interior	6754
+Arginine	Motility	Cellular Processes	-0.075	0.027	2.734	0.00625	0.00737	**		interior	6754
+Arginine	Posttrans. Mod	Cellular Processes	0.191	0.034	-5.578	2.44e-8	7.97e-8	***		interior	6754
+Arginine	Inorganic Ion Transport	Metabolism	-0.108	0.028	3.874	1.07e-4	1.74e-4	***		interior	6754
+Arginine	Secondary Metabolites	Metabolism	-0.139	0.034	4.137	3.52e-5	6.23e-5	***		interior	6754
+Arginine	Signal Transduction	Cellular Processes	-0.154	0.03	5.205	1.94e-7	5.48e-7	***		interior	6754
+Arginine	Intracellular Traffic	Cellular Processes	0.069	0.032	-2.162	0.0306	0.0332	*		interior	6754
+Arginine	Defense	Cellular Processes	0.092	0.029	-3.197	0.00139	0.00178	**		interior	6754
+Serine	Energy Production	Metabolism	-0.26	0.05	5.201	1.98e-7	5.53e-7	***		interior	6754
+Serine	Cell Cycle	Cellular Processes	0.387	0.05	-7.694	1.42e-14	1.14e-13	***		interior	6754
+Serine	Amino Acid Transport	Metabolism	-0.212	0.055	3.865	1.11e-4	1.78e-4	***		interior	6754
+Serine	Nucleotide Transport	Metabolism	0.426	0.049	-8.684	3.82e-18	4.59e-17	***		interior	6754
+Serine	Carbohydrate Transport	Metabolism	0.132	0.057	-2.308	0.021	0.0235	*	btol limit reached	interior	6754
+Serine	Coenzyme Transport	Metabolism	0.277	0.057	-4.842	1.29e-6	3.09e-6	***		interior	6754
+Serine	Lipid Transport	Metabolism	0.081	0.058	-1.411	0.158	0.163			interior	6754
+Serine	Translation	Information Storage	0.375	0.043	-8.783	1.58e-18	2.07e-17	***		interior	6754
+Serine	Transcription	Information Storage	-0.282	0.059	4.78	1.75e-6	4.13e-6	***		interior	6754
+Serine	Replication/Repair	Information Storage	0.241	0.041	-5.85	4.91e-9	1.79e-8	***		interior	6754
+Serine	Cell Wall	Cellular Processes	0.286	0.059	-4.844	1.27e-6	3.09e-6	***		interior	6754
+Serine	Motility	Cellular Processes	0.106	0.06	-1.762	0.0781	0.082			interior	6754
+Serine	Posttrans. Mod	Cellular Processes	0.169	0.048	-3.551	3.84e-4	5.56e-4	***		interior	6754
+Serine	Inorganic Ion Transport	Metabolism	-0.17	0.042	4.034	5.49e-5	9.36e-5	***		interior	6754
+Serine	Secondary Metabolites	Metabolism	-0.413	0.055	7.454	9.03e-14	6.05e-13	***		interior	6754
+Serine	Signal Transduction	Cellular Processes	-0.277	0.052	5.323	1.02e-7	2.98e-7	***		interior	6754
+Serine	Intracellular Traffic	Cellular Processes	0.151	0.052	-2.888	0.00387	0.0047	**		interior	6754
+Serine	Defense	Cellular Processes	0.204	0.063	-3.231	0.00123	0.00161	**		interior	6754
+Methionine	Energy Production	Metabolism	-0.112	0.031	3.66	2.52e-4	3.76e-4	***		interior	6754
+Methionine	Cell Cycle	Cellular Processes	0.162	0.031	-5.252	1.51e-7	4.3e-7	***		interior	6754
+Methionine	Amino Acid Transport	Metabolism	-0.24	0.036	6.629	3.39e-11	1.84e-10	***		interior	6754
+Methionine	Nucleotide Transport	Metabolism	0.217	0.034	-6.455	1.08e-10	5.28e-10	***		interior	6754
+Methionine	Carbohydrate Transport	Metabolism	-0.11	0.034	3.199	0.00138	0.00177	**		interior	6754
+Methionine	Coenzyme Transport	Metabolism	-0.104	0.032	3.222	0.00127	0.00165	**		interior	6754
+Methionine	Lipid Transport	Metabolism	-0.12	0.036	3.341	8.35e-4	0.00112	**		interior	6754
+Methionine	Translation	Information Storage	0.339	0.037	-9.096	9.37e-20	1.59e-18	***		interior	6754
+Methionine	Transcription	Information Storage	-0.177	0.033	5.369	7.91e-8	2.35e-7	***		interior	6754
+Methionine	Replication/Repair	Information Storage	0.168	0.027	-6.147	7.91e-10	3.3e-9	***		interior	6754
+Methionine	Cell Wall	Cellular Processes	-0.028	0.037	0.769	0.442	0.444			interior	6754
+Methionine	Motility	Cellular Processes	-0.107	0.031	3.414	6.4e-4	8.77e-4	***		interior	6754
+Methionine	Posttrans. Mod	Cellular Processes	0.281	0.037	-7.542	4.62e-14	3.25e-13	***		interior	6754
+Methionine	Inorganic Ion Transport	Metabolism	0.038	0.027	-1.39	0.164	0.169			interior	6754
+Methionine	Secondary Metabolites	Metabolism	-0.166	0.036	4.629	3.68e-6	7.85e-6	***		interior	6754
+Methionine	Signal Transduction	Cellular Processes	-0.185	0.031	5.956	2.58e-9	9.52e-9	***		interior	6754
+Methionine	Intracellular Traffic	Cellular Processes	0.142	0.035	-4.035	5.46e-5	9.35e-5	***		interior	6754
+Methionine	Defense	Cellular Processes	-0.071	0.032	2.223	0.0262	0.0287	*		interior	6754
+Tryptophan	Energy Production	Metabolism	-0.157	0.032	4.922	8.55e-7	2.16e-6	***		interior	6754
+Tryptophan	Cell Cycle	Cellular Processes	0.351	0.033	-10.601	2.96e-26	1.42e-24	***		interior	6754
+Tryptophan	Amino Acid Transport	Metabolism	-0.243	0.037	6.613	3.77e-11	1.94e-10	***		interior	6754
+Tryptophan	Nucleotide Transport	Metabolism	0.318	0.036	-8.827	1.07e-18	1.47e-17	***		interior	6754
+Tryptophan	Carbohydrate Transport	Metabolism	0.188	0.037	-5.039	4.67e-7	1.22e-6	***		interior	6754
+Tryptophan	Coenzyme Transport	Metabolism	-0.318	0.035	9.042	1.53e-19	2.45e-18	***		interior	6754
+Tryptophan	Lipid Transport	Metabolism	-0.127	0.038	3.37	7.52e-4	0.00102	**		interior	6754
+Tryptophan	Translation	Information Storage	0.623	0.041	-15.133	9.81e-52	2.83e-49	***		interior	6754
+Tryptophan	Transcription	Information Storage	0.147	0.035	-4.168	3.07e-5	5.46e-5	***		interior	6754
+Tryptophan	Replication/Repair	Information Storage	0.229	0.029	-7.824	5.14e-15	4.35e-14	***		interior	6754
+Tryptophan	Cell Wall	Cellular Processes	0.262	0.044	-5.997	2.01e-9	7.82e-9	***		interior	6754
+Tryptophan	Motility	Cellular Processes	-0.159	0.035	4.568	4.92e-6	1.03e-5	***		interior	6754
+Tryptophan	Posttrans. Mod	Cellular Processes	0.221	0.039	-5.712	1.12e-8	3.84e-8	***		interior	6754
+Tryptophan	Inorganic Ion Transport	Metabolism	-0.242	0.033	7.23	4.83e-13	3.09e-12	***		interior	6754
+Tryptophan	Secondary Metabolites	Metabolism	-0.354	0.04	8.941	3.86e-19	5.86e-18	***		interior	6754
+Tryptophan	Signal Transduction	Cellular Processes	-0.332	0.032	10.282	8.49e-25	3.06e-23	***		interior	6754
+Tryptophan	Intracellular Traffic	Cellular Processes	-0.103	0.037	2.803	0.00506	0.00607	**		interior	6754
+Tryptophan	Defense	Cellular Processes	0.142	0.033	-4.353	1.34e-5	2.58e-5	***		interior	6754
+Phenylalanine	Energy Production	Metabolism	-0.149	0.03	4.947	7.52e-7	1.92e-6	***		interior	6754
+Phenylalanine	Cell Cycle	Cellular Processes	0.166	0.031	-5.426	5.76e-8	1.75e-7	***		interior	6754
+Phenylalanine	Amino Acid Transport	Metabolism	-0.442	0.041	10.801	3.42e-27	2.46e-25	***		interior	6754
+Phenylalanine	Nucleotide Transport	Metabolism	0.203	0.033	-6.221	4.95e-10	2.19e-9	***		interior	6754
+Phenylalanine	Carbohydrate Transport	Metabolism	-0.142	0.034	4.13	3.62e-5	6.36e-5	***		interior	6754
+Phenylalanine	Coenzyme Transport	Metabolism	-0.165	0.032	5.102	3.37e-7	9.06e-7	***		interior	6754
+Phenylalanine	Lipid Transport	Metabolism	-0.076	0.033	2.317	0.0205	0.0231	*		interior	6754
+Phenylalanine	Translation	Information Storage	0.275	0.036	-7.563	3.93e-14	2.84e-13	***		interior	6754
+Phenylalanine	Transcription	Information Storage	-0.145	0.032	4.549	5.4e-6	1.11e-5	***		interior	6754
+Phenylalanine	Replication/Repair	Information Storage	0.163	0.026	-6.164	7.1e-10	3.05e-9	***		interior	6754
+Phenylalanine	Cell Wall	Cellular Processes	0.339	0.038	-8.828	1.06e-18	1.47e-17	***		interior	6754
+Phenylalanine	Motility	Cellular Processes	-0.116	0.03	3.891	9.97e-5	1.64e-4	***		interior	6754
+Phenylalanine	Posttrans. Mod	Cellular Processes	0.3	0.037	-8.137	4.04e-16	4.15e-15	***		interior	6754
+Phenylalanine	Inorganic Ion Transport	Metabolism	-0.218	0.031	7.029	2.08e-12	1.22e-11	***		interior	6754
+Phenylalanine	Secondary Metabolites	Metabolism	-0.142	0.035	4.123	3.73e-5	6.52e-5	***		interior	6754
+Phenylalanine	Signal Transduction	Cellular Processes	-0.18	0.03	6.016	1.78e-9	7.04e-9	***		interior	6754
+Phenylalanine	Intracellular Traffic	Cellular Processes	0.135	0.034	-3.952	7.75e-5	1.3e-4	***		interior	6754
+Phenylalanine	Defense	Cellular Processes	0.087	0.031	-2.784	0.00536	0.00638	**		interior	6754
+Tyrosine	Energy Production	Metabolism	-0.184	0.033	5.507	3.65e-8	1.15e-7	***		interior	6754
+Tyrosine	Cell Cycle	Cellular Processes	0.256	0.033	-7.69	1.47e-14	1.15e-13	***		interior	6754
+Tyrosine	Amino Acid Transport	Metabolism	-0.435	0.043	10.105	5.2499999999999995e-24	1.3800000000000001e-22	***		interior	6754
+Tyrosine	Nucleotide Transport	Metabolism	0.278	0.035	-7.861	3.83e-15	3.44e-14	***		interior	6754
+Tyrosine	Carbohydrate Transport	Metabolism	-0.126	0.036	3.484	4.93e-4	6.97e-4	***		interior	6754
+Tyrosine	Coenzyme Transport	Metabolism	-0.277	0.036	7.609	2.76e-14	2.09e-13	***		interior	6754
+Tyrosine	Lipid Transport	Metabolism	-0.147	0.036	4.06	4.92e-5	8.48e-5	***		interior	6754
+Tyrosine	Translation	Information Storage	0.391	0.04	-9.736	2.11e-22	4.6800000000000005e-21	***		interior	6754
+Tyrosine	Transcription	Information Storage	-0.143	0.034	4.201	2.65e-5	4.78e-5	***		interior	6754
+Tyrosine	Replication/Repair	Information Storage	0.175	0.028	-6.155	7.51e-10	3.18e-9	***		interior	6754
+Tyrosine	Cell Wall	Cellular Processes	0.299	0.038	-7.857	3.94e-15	3.44e-14	***		interior	6754
+Tyrosine	Motility	Cellular Processes	-0.151	0.031	4.868	1.13e-6	2.79e-6	***		interior	6754
+Tyrosine	Posttrans. Mod	Cellular Processes	0.307	0.038	-8.12	4.66e-16	4.63e-15	***		interior	6754
+Tyrosine	Inorganic Ion Transport	Metabolism	-0.24	0.032	7.476	7.69e-14	5.27e-13	***		interior	6754
+Tyrosine	Secondary Metabolites	Metabolism	-0.248	0.039	6.381	1.76e-10	8.43e-10	***		interior	6754
+Tyrosine	Signal Transduction	Cellular Processes	-0.226	0.033	6.782	1.19e-11	6.7e-11	***		interior	6754
+Tyrosine	Intracellular Traffic	Cellular Processes	0.123	0.036	-3.397	6.81e-4	9.29e-4	***		interior	6754
+Tyrosine	Defense	Cellular Processes	0.119	0.034	-3.546	3.92e-4	5.61e-4	***		interior	6754
+Cysteine	Energy Production	Metabolism	-0.16	0.043	3.675	2.38e-4	3.59e-4	***		interior	6754
+Cysteine	Cell Cycle	Cellular Processes	0.233	0.044	-5.344	9.11e-8	2.68e-7	***		interior	6754
+Cysteine	Amino Acid Transport	Metabolism	-0.374	0.053	7.093	1.31e-12	8.05e-12	***		interior	6754
+Cysteine	Nucleotide Transport	Metabolism	0.439	0.052	-8.388	4.93e-17	5.26e-16	***		interior	6754
+Cysteine	Carbohydrate Transport	Metabolism	0.103	0.045	-2.298	0.0216	0.0241	*		interior	6754
+Cysteine	Coenzyme Transport	Metabolism	0.164	0.042	-3.877	1.06e-4	1.73e-4	***		interior	6754
+Cysteine	Lipid Transport	Metabolism	-0.148	0.042	3.546	3.91e-4	5.61e-4	***		interior	6754
+Cysteine	Translation	Information Storage	0.612	0.057	-10.656	1.64e-26	9.46e-25	***		interior	6754
+Cysteine	Transcription	Information Storage	-0.2	0.044	4.533	5.81e-6	1.19e-5	***		interior	6754
+Cysteine	Replication/Repair	Information Storage	0.333	0.042	-7.981	1.45e-15	1.35e-14	***		interior	6754
+Cysteine	Cell Wall	Cellular Processes	0.302	0.054	-5.609	2.04e-8	6.74e-8	***		interior	6754
+Cysteine	Motility	Cellular Processes	-0.176	0.036	4.831	1.36e-6	3.24e-6	***		interior	6754
+Cysteine	Posttrans. Mod	Cellular Processes	0.311	0.048	-6.477	9.36e-11	4.65e-10	***		interior	6754
+Cysteine	Inorganic Ion Transport	Metabolism	-0.134	0.036	3.696	2.19e-4	3.31e-4	***		interior	6754
+Cysteine	Secondary Metabolites	Metabolism	-0.386	0.055	7.051	1.77e-12	1.06e-11	***		interior	6754
+Cysteine	Signal Transduction	Cellular Processes	-0.314	0.047	6.641	3.11e-11	1.73e-10	***		interior	6754
+Cysteine	Intracellular Traffic	Cellular Processes	0.22	0.05	-4.409	1.04e-5	2.05e-5	***		interior	6754
+Cysteine	Defense	Cellular Processes	-0.166	0.036	4.585	4.54e-6	9.54e-6	***		interior	6754
+Leucine	Energy Production	Metabolism	-0.127	0.029	4.302	1.69e-5	3.22e-5	***		interior	6754
+Leucine	Cell Cycle	Cellular Processes	-0.028	0.028	1.006	0.314	0.318			interior	6754
+Leucine	Amino Acid Transport	Metabolism	-0.173	0.035	4.962	6.96e-7	1.79e-6	***		interior	6754
+Leucine	Nucleotide Transport	Metabolism	0.2	0.032	-6.285	3.28e-10	1.48e-9	***		interior	6754
+Leucine	Carbohydrate Transport	Metabolism	-0.112	0.033	3.436	5.91e-4	8.14e-4	***		interior	6754
+Leucine	Coenzyme Transport	Metabolism	0.049	0.029	-1.698	0.0896	0.0938		btol limit reached	interior	6754
+Leucine	Lipid Transport	Metabolism	0.029	0.031	-0.927	0.354	0.356			interior	6754
+Leucine	Translation	Information Storage	0.344	0.037	-9.268	1.9e-20	3.41e-19	***		interior	6754
+Leucine	Transcription	Information Storage	-0.099	0.03	3.257	0.00113	0.00149	**		interior	6754
+Leucine	Replication/Repair	Information Storage	0.161	0.026	-6.176	6.58e-10	2.87e-9	***		interior	6754
+Leucine	Cell Wall	Cellular Processes	0.169	0.036	-4.66	3.16e-6	6.89e-6	***		interior	6754
+Leucine	Motility	Cellular Processes	-0.079	0.028	2.761	0.00577	0.00684	**		interior	6754
+Leucine	Posttrans. Mod	Cellular Processes	0.285	0.037	-7.783	7.07e-15	5.82e-14	***		interior	6754
+Leucine	Inorganic Ion Transport	Metabolism	-0.171	0.03	5.761	8.35e-9	2.97e-8	***		interior	6754
+Leucine	Secondary Metabolites	Metabolism	-0.158	0.034	4.652	3.29e-6	7.13e-6	***		interior	6754
+Leucine	Signal Transduction	Cellular Processes	-0.163	0.03	5.502	3.75e-8	1.18e-7	***		interior	6754
+Leucine	Intracellular Traffic	Cellular Processes	0.122	0.033	-3.667	2.45e-4	3.68e-4	***		interior	6754
+Leucine	Defense	Cellular Processes	0.09	0.029	-3.075	0.00211	0.00263	**		interior	6754
+Histidine	Energy Production	Metabolism	-0.075	0.03	2.474	0.0134	0.0154	*		interior	6754
+Histidine	Cell Cycle	Cellular Processes	0.124	0.03	-4.089	4.33e-5	7.51e-5	***		interior	6754
+Histidine	Amino Acid Transport	Metabolism	-0.134	0.036	3.739	1.84e-4	2.84e-4	***		interior	6754
+Histidine	Nucleotide Transport	Metabolism	0.205	0.034	-6.072	1.26e-9	5.06e-9	***		interior	6754
+Histidine	Carbohydrate Transport	Metabolism	-0.08	0.034	2.367	0.0179	0.0203	*		interior	6754
+Histidine	Coenzyme Transport	Metabolism	-0.075	0.031	2.418	0.0156	0.0177	*		interior	6754
+Histidine	Lipid Transport	Metabolism	-0.062	0.034	1.833	0.0668	0.0707			interior	6754
+Histidine	Translation	Information Storage	0.409	0.039	-10.506	8.09e-26	3.33e-24	***		interior	6754
+Histidine	Transcription	Information Storage	-0.11	0.033	3.375	7.37e-4	0.001	**		interior	6754
+Histidine	Replication/Repair	Information Storage	0.129	0.027	-4.851	1.23e-6	3e-6	***		interior	6754
+Histidine	Cell Wall	Cellular Processes	0.195	0.038	-5.088	3.61e-7	9.55e-7	***		interior	6754
+Histidine	Motility	Cellular Processes	-0.136	0.032	4.249	2.14e-5	3.91e-5	***		interior	6754
+Histidine	Posttrans. Mod	Cellular Processes	0.246	0.037	-6.613	3.76e-11	1.94e-10	***		interior	6754
+Histidine	Inorganic Ion Transport	Metabolism	-0.137	0.031	4.478	7.54e-6	1.51e-5	***		interior	6754
+Histidine	Secondary Metabolites	Metabolism	-0.094	0.035	2.677	0.00742	0.00868	**		interior	6754
+Histidine	Signal Transduction	Cellular Processes	-0.158	0.031	5.122	3.02e-7	8.29e-7	***		interior	6754
+Histidine	Intracellular Traffic	Cellular Processes	0.158	0.035	-4.505	6.65e-6	1.35e-5	***		interior	6754
+Histidine	Defense	Cellular Processes	-0.07	0.032	2.214	0.0268	0.0293	*		interior	6754
+Proline	Energy Production	Metabolism	-0.092	0.031	2.916	0.00355	0.00433	**		interior	6754
+Proline	Cell Cycle	Cellular Processes	0.174	0.032	-5.404	6.5e-8	1.95e-7	***		interior	6754
+Proline	Amino Acid Transport	Metabolism	-0.111	0.037	3.019	0.00254	0.00313	**		interior	6754
+Proline	Nucleotide Transport	Metabolism	0.354	0.037	-9.547	1.3400000000000002e-21	2.75e-20	***		interior	6754
+Proline	Carbohydrate Transport	Metabolism	-0.124	0.035	3.481	4.99e-4	7.01e-4	***		interior	6754
+Proline	Coenzyme Transport	Metabolism	-0.116	0.033	3.578	3.47e-4	5.07e-4	***		interior	6754
+Proline	Lipid Transport	Metabolism	-0.066	0.034	1.966	0.0493	0.0528			interior	6754
+Proline	Translation	Information Storage	0.455	0.041	-11.142	7.82e-29	1.1300000000000001e-26	***		interior	6754
+Proline	Transcription	Information Storage	-0.199	0.035	5.705	1.17e-8	3.95e-8	***		interior	6754
+Proline	Replication/Repair	Information Storage	0.17	0.028	-5.962	2.5e-9	9.33e-9	***		interior	6754
+Proline	Cell Wall	Cellular Processes	0.259	0.04	-6.556	5.52e-11	2.79e-10	***		interior	6754
+Proline	Motility	Cellular Processes	-0.198	0.033	6.084	1.17e-9	4.83e-9	***		interior	6754
+Proline	Posttrans. Mod	Cellular Processes	0.401	0.04	-10.108	5.11e-24	1.3800000000000001e-22	***		interior	6754
+Proline	Inorganic Ion Transport	Metabolism	-0.163	0.032	5.102	3.37e-7	9.06e-7	***		interior	6754
+Proline	Secondary Metabolites	Metabolism	-0.138	0.037	3.759	1.7e-4	2.65e-4	***		interior	6754
+Proline	Signal Transduction	Cellular Processes	-0.271	0.034	8.039	9.06e-16	8.7e-15	***		interior	6754
+Proline	Intracellular Traffic	Cellular Processes	0.146	0.036	-4.024	5.73e-5	9.65e-5	***		interior	6754
+Proline	Defense	Cellular Processes	0.098	0.033	-3.021	0.00252	0.00311	**		interior	6754
+Asparagine	Energy Production	Metabolism	0.152	0.054	-2.827	0.00469	0.00565	**		interior	6754
+Asparagine	Cell Cycle	Cellular Processes	0.246	0.056	-4.369	1.25e-5	2.43e-5	***		interior	6754
+Asparagine	Amino Acid Transport	Metabolism	-0.23	0.06	3.853	1.17e-4	1.86e-4	***		interior	6754
+Asparagine	Nucleotide Transport	Metabolism	0.457	0.054	-8.519	1.61e-17	1.79e-16	***		interior	6754
+Asparagine	Carbohydrate Transport	Metabolism	0.087	0.061	-1.429	0.153	0.158			interior	6754
+Asparagine	Coenzyme Transport	Metabolism	0.175	0.056	-3.138	0.0017	0.00217	**		interior	6754
+Asparagine	Lipid Transport	Metabolism	-0.127	0.044	2.859	0.00425	0.00515	**		interior	6754
+Asparagine	Translation	Information Storage	0.493	0.05	-9.85	6.859999999999999e-23	1.65e-21	***		interior	6754
+Asparagine	Transcription	Information Storage	-0.11	0.06	1.848	0.0646	0.0687			interior	6754
+Asparagine	Replication/Repair	Information Storage	-0.034	0.048	0.698	0.485	0.485			interior	6754
+Asparagine	Cell Wall	Cellular Processes	0.194	0.063	-3.07	0.00214	0.00265	**		interior	6754
+Asparagine	Motility	Cellular Processes	-0.171	0.043	3.944	8e-5	1.33e-4	***		interior	6754
+Asparagine	Posttrans. Mod	Cellular Processes	0.412	0.054	-7.563	3.95e-14	2.84e-13	***		interior	6754
+Asparagine	Inorganic Ion Transport	Metabolism	-0.194	0.046	4.204	2.62e-5	4.75e-5	***		interior	6754
+Asparagine	Secondary Metabolites	Metabolism	-0.36	0.057	6.305	2.88e-10	1.34e-9	***		interior	6754
+Asparagine	Signal Transduction	Cellular Processes	-0.307	0.056	5.435	5.49e-8	1.68e-7	***		interior	6754
+Asparagine	Intracellular Traffic	Cellular Processes	0.208	0.058	-3.586	3.36e-4	4.94e-4	***		interior	6754
+Asparagine	Defense	Cellular Processes	-0.186	0.039	4.767	1.87e-6	4.38e-6	***		interior	6754
+Valine	Energy Production	Metabolism	-0.146	0.033	4.475	7.64e-6	1.52e-5	***		interior	6754
+Valine	Cell Cycle	Cellular Processes	0.134	0.032	-4.252	2.12e-5	3.9e-5	***		interior	6754
+Valine	Amino Acid Transport	Metabolism	-0.45	0.044	10.141	3.63e-24	1.16e-22	***		interior	6754
+Valine	Nucleotide Transport	Metabolism	0.185	0.036	-5.178	2.24e-7	6.22e-7	***		interior	6754
+Valine	Carbohydrate Transport	Metabolism	0.086	0.035	-2.436	0.0148	0.017	*		interior	6754
+Valine	Coenzyme Transport	Metabolism	0.1	0.032	-3.092	0.00199	0.0025	**		interior	6754
+Valine	Lipid Transport	Metabolism	-0.068	0.033	2.055	0.0399	0.0429	*		interior	6754
+Valine	Translation	Information Storage	0.24	0.038	-6.284	3.29e-10	1.48e-9	***		interior	6754
+Valine	Transcription	Information Storage	-0.164	0.035	4.716	2.41e-6	5.47e-6	***		interior	6754
+Valine	Replication/Repair	Information Storage	0.104	0.028	-3.758	1.71e-4	2.65e-4	***		interior	6754
+Valine	Cell Wall	Cellular Processes	0.22	0.04	-5.509	3.61e-8	1.15e-7	***		interior	6754
+Valine	Motility	Cellular Processes	0.082	0.031	-2.628	0.00859	0.00993	**		interior	6754
+Valine	Posttrans. Mod	Cellular Processes	0.207	0.037	-5.617	1.95e-8	6.52e-8	***		interior	6754
+Valine	Inorganic Ion Transport	Metabolism	-0.16	0.032	4.992	5.98e-7	1.55e-6	***		interior	6754
+Valine	Secondary Metabolites	Metabolism	0.077	0.036	-2.148	0.0317	0.0343	*		interior	6754
+Valine	Signal Transduction	Cellular Processes	-0.138	0.032	4.262	2.03e-5	3.79e-5	***		interior	6754
+Valine	Intracellular Traffic	Cellular Processes	0.139	0.036	-3.83	1.28e-4	2.03e-4	***		interior	6754
+Valine	Defense	Cellular Processes	-0.077	0.032	2.431	0.0151	0.0172	*		interior	6754
+Threonine	Energy Production	Metabolism	-0.099	0.03	3.294	9.88e-4	0.00131	**		interior	6754
+Threonine	Cell Cycle	Cellular Processes	0.102	0.03	-3.452	5.57e-4	7.75e-4	***		interior	6754
+Threonine	Amino Acid Transport	Metabolism	-0.205	0.036	5.755	8.64e-9	3.04e-8	***		interior	6754
+Threonine	Nucleotide Transport	Metabolism	0.127	0.033	-3.857	1.15e-4	1.84e-4	***		interior	6754
+Threonine	Carbohydrate Transport	Metabolism	0.074	0.033	-2.276	0.0228	0.0253	*	btol limit reached	interior	6754
+Threonine	Coenzyme Transport	Metabolism	-0.11	0.032	3.464	5.31e-4	7.43e-4	***		interior	6754
+Threonine	Lipid Transport	Metabolism	0.035	0.031	-1.111	0.266	0.27			interior	6754
+Threonine	Translation	Information Storage	0.215	0.036	-5.962	2.49e-9	9.33e-9	***		interior	6754
+Threonine	Transcription	Information Storage	-0.114	0.032	3.555	3.79e-4	5.51e-4	***		interior	6754
+Threonine	Replication/Repair	Information Storage	0.096	0.026	-3.723	1.97e-4	3.01e-4	***		interior	6754
+Threonine	Cell Wall	Cellular Processes	0.157	0.038	-4.173	3e-5	5.37e-5	***		interior	6754
+Threonine	Motility	Cellular Processes	0.08	0.029	-2.785	0.00535	0.00638	**		interior	6754
+Threonine	Posttrans. Mod	Cellular Processes	0.207	0.036	-5.712	1.11e-8	3.84e-8	***		interior	6754
+Threonine	Inorganic Ion Transport	Metabolism	-0.161	0.031	5.273	1.34e-7	3.86e-7	***		interior	6754
+Threonine	Secondary Metabolites	Metabolism	-0.133	0.035	3.795	1.47e-4	2.31e-4	***		interior	6754
+Threonine	Signal Transduction	Cellular Processes	-0.135	0.03	4.477	7.56e-6	1.51e-5	***		interior	6754
+Threonine	Intracellular Traffic	Cellular Processes	0.111	0.034	-3.245	0.00117	0.00154	**		interior	6754
+Threonine	Defense	Cellular Processes	0.099	0.031	-3.24	0.0012	0.00157	**		interior	6754
+Glutamine	Energy Production	Metabolism	-0.13	0.037	3.533	4.1e-4	5.85e-4	***		interior	6754
+Glutamine	Cell Cycle	Cellular Processes	0.23	0.057	-4.028	5.62e-5	9.53e-5	***		interior	6754
+Glutamine	Amino Acid Transport	Metabolism	-0.164	0.043	3.806	1.41e-4	2.22e-4	***		interior	6754
+Glutamine	Nucleotide Transport	Metabolism	0.281	0.061	-4.638	3.51e-6	7.55e-6	***		interior	6754
+Glutamine	Carbohydrate Transport	Metabolism	-0.135	0.05	2.691	0.00713	0.00839	**		interior	6754
+Glutamine	Coenzyme Transport	Metabolism	-0.183	0.049	3.706	2.1e-4	3.2e-4	***		interior	6754
+Glutamine	Lipid Transport	Metabolism	-0.194	0.049	3.94	8.14e-5	1.35e-4	***		interior	6754
+Glutamine	Translation	Information Storage	0.62	0.072	-8.647	5.3e-18	6.11e-17	***		interior	6754
+Glutamine	Transcription	Information Storage	0.107	0.051	-2.099	0.0358	0.0386	*		interior	6754
+Glutamine	Replication/Repair	Information Storage	0.286	0.049	-5.831	5.52e-9	1.99e-8	***		interior	6754
+Glutamine	Cell Wall	Cellular Processes	0.235	0.064	-3.638	2.75e-4	4.06e-4	***		interior	6754
+Glutamine	Motility	Cellular Processes	-0.114	0.043	2.664	0.00771	0.009	**		interior	6754
+Glutamine	Posttrans. Mod	Cellular Processes	0.321	0.059	-5.469	4.52e-8	1.4e-7	***		interior	6754
+Glutamine	Inorganic Ion Transport	Metabolism	-0.242	0.051	4.743	2.11e-6	4.85e-6	***		interior	6754
+Glutamine	Secondary Metabolites	Metabolism	-0.211	0.054	3.867	1.1e-4	1.78e-4	***		interior	6754
+Glutamine	Signal Transduction	Cellular Processes	-0.282	0.06	4.706	2.52e-6	5.64e-6	***		interior	6754
+Glutamine	Intracellular Traffic	Cellular Processes	0.282	0.061	-4.61	4.02e-6	8.51e-6	***		interior	6754
+Glutamine	Defense	Cellular Processes	-0.176	0.04	4.366	1.27e-5	2.45e-5	***		interior	6754

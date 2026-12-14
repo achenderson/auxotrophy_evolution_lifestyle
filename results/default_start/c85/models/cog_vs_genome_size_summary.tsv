@@ -1,0 +1,2 @@
+threshold	n_genomes	r_gs_burden	rho_gs_burden	mean_R2_gs_alone	mean_R2_cog_alone	mean_R2_cog_given_gs	mean_R2_gs_given_cog	mean_cog_retained	mean_gs_retained	cog_retained_ratio_of_means	gs_retained_ratio_of_means	n_BH_sig_cog	n_dAIC_favours_cog	n_dAIC_favours_gs	n_aa	n_negative_R2
+85	6754	-0.31067979768320353	-0.33479826112374844	0.06060654805047689	0.10382906394430191	0.06189316608639392	0.016737389666565825	0.5909000475657693	0.28813016489772314	0.5961063668993096	0.2761647083517426	16	16	14	16	0

@@ -1,0 +1,3 @@
+removal_set	n_pairs	pearson_r	mean_abs_delta_log2	enrich_sign_flips	crossovers_same	n_aa
+old_list	111	0.9993812996119626	0.04608103289860297	1	15	16
+extended	111	0.9992755195075881	0.0768296113016868	1	15	16

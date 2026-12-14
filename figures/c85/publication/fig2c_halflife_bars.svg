@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='170.08pt' height='212.60pt' viewBox='0 0 170.08 212.60'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: none;'/>
+<defs>
+  <clipPath id='cpMC4wMHwxNzAuMDh8MC4wMHwyMTIuNjA='>
+    <rect x='0.00' y='0.00' width='170.08' height='212.60' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwxNzAuMDh8MC4wMHwyMTIuNjA=)'>
+</g>
+<defs>
+  <clipPath id='cpMjEuNzF8MTY0LjQxfDUuNjd8MTc4Ljgx'>
+    <rect x='21.71' y='5.67' width='142.70' height='173.14' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjEuNzF8MTY0LjQxfDUuNjd8MTc4Ljgx)'>
+<polyline points='21.71,178.81 21.71,5.67 ' style='stroke-width: 0.53; stroke: #E5E5E5; stroke-linecap: butt;' />
+<polyline points='56.21,178.81 56.21,5.67 ' style='stroke-width: 0.53; stroke: #E5E5E5; stroke-linecap: butt;' />
+<polyline points='90.71,178.81 90.71,5.67 ' style='stroke-width: 0.53; stroke: #E5E5E5; stroke-linecap: butt;' />
+<polyline points='125.21,178.81 125.21,5.67 ' style='stroke-width: 0.53; stroke: #E5E5E5; stroke-linecap: butt;' />
+<polyline points='159.71,178.81 159.71,5.67 ' style='stroke-width: 0.53; stroke: #E5E5E5; stroke-linecap: butt;' />
+<rect x='21.71' y='19.03' width='36.47' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #465D55;' />
+<rect x='21.71' y='29.72' width='22.75' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2E4D6F;' />
+<rect x='21.71' y='51.09' width='61.63' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #235D46;' />
+<rect x='21.71' y='61.78' width='94.30' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #9E7C62;' />
+<rect x='21.71' y='72.47' width='123.74' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #CB7456;' />
+<rect x='21.71' y='83.16' width='99.21' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #CF8683;' />
+<rect x='21.71' y='93.84' width='84.58' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #995556;' />
+<rect x='21.71' y='104.53' width='113.02' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #B3573B;' />
+<rect x='21.71' y='115.22' width='99.95' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #854B56;' />
+<rect x='21.71' y='125.91' width='93.70' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #69476A;' />
+<rect x='21.71' y='136.60' width='94.44' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #A57EA0;' />
+<rect x='21.71' y='147.28' width='90.15' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #CEAA38;' />
+<rect x='21.71' y='157.97' width='73.91' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #9C7C50;' />
+<rect x='21.71' y='168.66' width='86.40' height='7.48' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #B38711;' />
+<rect x='21.71' y='8.34' width='85.97' height='7.48' style='stroke-width: 0.85; stroke: #666666; stroke-dasharray: 6.83,6.83; stroke-linecap: butt; stroke-linejoin: miter; fill: #5B859E;' />
+<rect x='21.71' y='40.41' width='135.91' height='7.48' style='stroke-width: 0.85; stroke: #666666; stroke-dasharray: 6.83,6.83; stroke-linecap: butt; stroke-linejoin: miter; fill: #637E4A;' />
+</g>
+<g clip-path='url(#cpMC4wMHwxNzAuMDh8MC4wMHwyMTIuNjA=)'>
+<text x='18.12' y='174.91' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Trp</text>
+<text x='18.12' y='164.22' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Pro</text>
+<text x='18.12' y='153.53' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Met</text>
+<text x='18.12' y='142.84' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>His</text>
+<text x='18.12' y='132.16' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Ile</text>
+<text x='18.12' y='121.47' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Phe</text>
+<text x='18.12' y='110.78' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Leu</text>
+<text x='18.12' y='100.09' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Val</text>
+<text x='18.12' y='89.40' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Thr</text>
+<text x='18.12' y='78.72' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Arg</text>
+<text x='18.12' y='68.03' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Tyr</text>
+<text x='18.12' y='57.34' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Cys</text>
+<text x='18.12' y='46.65' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Lys</text>
+<text x='18.12' y='35.96' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Ser</text>
+<text x='18.12' y='25.28' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Asn</text>
+<text x='18.12' y='14.59' text-anchor='end' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>Gln</text>
+<text x='21.71' y='187.41' text-anchor='middle' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>0.0</text>
+<text x='56.21' y='187.41' text-anchor='middle' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>0.2</text>
+<text x='90.71' y='187.41' text-anchor='middle' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>0.4</text>
+<text x='125.21' y='187.41' text-anchor='middle' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>0.6</text>
+<text x='159.71' y='187.41' text-anchor='middle' style='font-size: 7.00px;fill: #404040; font-family: "Arial";'>0.8</text>
+<text x='93.06' y='196.60' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";'>Phylogenetic half-life</text>
+<text x='93.06' y='205.24' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";'>(substitutions per site)</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+gtdb_class	n_mags_tree	n_env	eligible_old_rule	eligible_env_rule
+Bacteroidia	1294	858	TRUE	TRUE
+Gammaproteobacteria	902	530	TRUE	TRUE
+Alphaproteobacteria	865	629	TRUE	TRUE
+Clostridia	836	745	TRUE	TRUE
+Verrucomicrobiae	198	160	TRUE	TRUE
+Actinomycetia	158	99	TRUE	TRUE
+Bacilli	128	100	TRUE	TRUE
+Clostridia_A	115	96	TRUE	TRUE
+Phycisphaerae	114	69	TRUE	TRUE
+Acidimicrobiia	113	86	TRUE	TRUE
+Cyanobacteriia	113	74	TRUE	TRUE
+Planctomycetes	88	66	TRUE	TRUE
+Acidobacteriae	73	56	TRUE	TRUE
+Spirochaetia	65	53	TRUE	TRUE
+Gemmatimonadetes	52	35	TRUE	FALSE

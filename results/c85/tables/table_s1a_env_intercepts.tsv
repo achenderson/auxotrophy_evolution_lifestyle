@@ -1,0 +1,17 @@
+Amino acid	Predictor	Estimate (log-odds)	Std. error	Z value	P value	P adj (BH)	Sig
+Lysine	(Intercept)	1.467	0.461	3.186	0.00144	0.00181	**
+Isoleucine	(Intercept)	0.31	0.247	1.254	0.21	0.21	
+Arginine	(Intercept)	0.509	0.287	1.775	0.0758	0.0758	
+Serine	(Intercept)	2.67	0.17	15.667	2.5199999999999995e-55	1.26e-54	***
+Methionine	(Intercept)	-0.244	0.238	-1.026	0.305	0.305	
+Tryptophan	(Intercept)	-0.233	0.263	-0.888	0.375	0.375	
+Phenylalanine	(Intercept)	0.054	0.303	0.179	0.858	0.858	
+Tyrosine	(Intercept)	0.382	0.256	1.493	0.135	0.226	
+Cysteine	(Intercept)	1.205	0.369	3.268	0.00108	0.00135	**
+Leucine	(Intercept)	0.098	0.284	0.345	0.73	0.73	
+Histidine	(Intercept)	-0.169	0.261	-0.646	0.518	0.518	
+Proline	(Intercept)	0.228	0.215	1.064	0.288	0.479	
+Asparagine	(Intercept)	2.114	0.298	7.084	1.4e-12	6.99e-12	***
+Valine	(Intercept)	0.559	0.221	2.533	0.0113	0.0282	*
+Threonine	(Intercept)	-0.158	0.275	-0.576	0.565	0.565	
+Glutamine	(Intercept)	1.641	0.685	2.396	0.0166	0.0166	*

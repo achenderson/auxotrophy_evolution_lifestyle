@@ -1,0 +1,64 @@
+Amino acid	Predictor	Estimate (log-odds)	Std. error	Z value	P value	P adj (BH)	Sig
+Lysine	Animal	-1.048	0.217	-4.82	1.43e-6	3.59e-6	***
+Lysine	Aquatic	-1.063	0.215	-4.953	7.29e-7	3.59e-6	***
+Lysine	Soil	0.177	0.236	0.748	0.454	0.454	
+Lysine	Plant	1.934	0.582	3.324	8.87e-4	0.00148	**
+Isoleucine	Animal	-0.247	0.108	-2.278	0.0227	0.0379	*
+Isoleucine	Aquatic	-0.266	0.087	-3.073	0.00212	0.0106	*
+Isoleucine	Soil	0.112	0.12	0.93	0.353	0.353	
+Isoleucine	Plant	0.401	0.195	2.061	0.0393	0.0492	*
+Arginine	Animal	-0.291	0.102	-2.864	0.00418	0.0209	*
+Arginine	Aquatic	-0.121	0.081	-1.488	0.137	0.22	
+Arginine	Soil	-0.013	0.105	-0.122	0.903	0.903	
+Arginine	Plant	0.425	0.182	2.329	0.0198	0.0496	*
+Serine	Animal	-0.677	0.206	-3.286	0.00101	0.00254	**
+Serine	Aquatic	-0.171	0.191	-0.895	0.371	0.371	
+Serine	Soil	0.427	0.295	1.447	0.148	0.246	
+Serine	Plant	0.421	0.461	0.914	0.361	0.371	
+Methionine	Animal	0.012	0.099	0.118	0.906	0.906	
+Methionine	Aquatic	-0.176	0.072	-2.435	0.0149	0.0744	
+Methionine	Soil	0.042	0.1	0.423	0.672	0.84	
+Methionine	Plant	0.121	0.147	0.824	0.41	0.683	
+Tryptophan	Animal	-0.527	0.112	-4.713	2.44e-6	1.22e-5	***
+Tryptophan	Aquatic	-0.128	0.088	-1.448	0.148	0.185	
+Tryptophan	Soil	-0.234	0.12	-1.941	0.0522	0.0871	
+Tryptophan	Plant	0.888	0.212	4.184	2.86e-5	7.15e-5	***
+Phenylalanine	Animal	-0.487	0.114	-4.262	2.03e-5	5.06e-5	***
+Phenylalanine	Aquatic	-0.476	0.111	-4.277	1.9e-5	5.06e-5	***
+Phenylalanine	Soil	0.324	0.124	2.606	0.00917	0.0115	*
+Phenylalanine	Plant	0.639	0.205	3.12	0.00181	0.00301	**
+Tyrosine	Animal	-0.249	0.1	-2.488	0.0129	0.0643	
+Tyrosine	Aquatic	0.057	0.067	0.86	0.39	0.562	
+Tyrosine	Soil	0.166	0.097	1.703	0.0885	0.221	
+Tyrosine	Plant	0.026	0.131	0.196	0.845	0.845	
+Cysteine	Animal	-0.598	0.198	-3.016	0.00257	0.00641	**
+Cysteine	Aquatic	-0.286	0.171	-1.669	0.0951	0.119	
+Cysteine	Soil	-0.135	0.21	-0.643	0.52	0.52	
+Cysteine	Plant	1.019	0.451	2.261	0.0238	0.0396	*
+Leucine	Animal	-0.698	0.123	-5.683	1.33e-8	6.63e-8	***
+Leucine	Aquatic	-0.584	0.129	-4.526	6.02e-6	1e-5	***
+Leucine	Soil	0.069	0.124	0.555	0.579	0.723	
+Leucine	Plant	1.213	0.263	4.608	4.06e-6	1e-5	***
+Histidine	Animal	-0.471	0.113	-4.179	2.92e-5	7.31e-5	***
+Histidine	Aquatic	-0.5	0.102	-4.902	9.51e-7	4.76e-6	***
+Histidine	Soil	0.137	0.12	1.137	0.256	0.319	
+Histidine	Plant	0.834	0.22	3.786	1.53e-4	2.55e-4	***
+Proline	Animal	-0.008	0.101	-0.079	0.937	0.937	
+Proline	Aquatic	-0.278	0.072	-3.884	1.03e-4	5.13e-4	***
+Proline	Soil	0.418	0.118	3.547	3.9e-4	9.75e-4	***
+Proline	Plant	-0.131	0.138	-0.951	0.342	0.427	
+Asparagine	Animal	-0.332	0.202	-1.642	0.1	0.126	
+Asparagine	Aquatic	-0.797	0.166	-4.795	1.62e-6	4.06e-6	***
+Asparagine	Soil	1.474	0.388	3.796	1.47e-4	2.45e-4	***
+Asparagine	Plant	-0.345	0.279	-1.237	0.216	0.216	
+Valine	Animal	-0.208	0.116	-1.783	0.0746	0.124	
+Valine	Aquatic	-0.011	0.089	-0.119	0.906	0.906	
+Valine	Soil	-0.186	0.117	-1.588	0.112	0.14	
+Valine	Plant	0.404	0.2	2.016	0.0438	0.109	
+Threonine	Animal	-0.462	0.109	-4.247	2.17e-5	6.2e-5	***
+Threonine	Aquatic	-0.433	0.103	-4.217	2.48e-5	6.2e-5	***
+Threonine	Soil	0.19	0.117	1.616	0.106	0.133	
+Threonine	Plant	0.706	0.209	3.381	7.21e-4	0.0012	**
+Glutamine	Animal	-1.073	0.291	-3.683	2.31e-4	2.44e-4	***
+Glutamine	Aquatic	-1.364	0.279	-4.888	1.02e-6	4.07e-6	***
+Glutamine	Soil	2.437	0.554	4.397	1.1e-5	2.2e-5	***

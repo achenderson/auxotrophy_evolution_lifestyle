@@ -1,0 +1,17 @@
+response	aic_full_fine	aic_intercept	delta_aic_fine	n_classes	classes_used	full_btol_warned	int_btol_warned	n_fine	classes_dropped_zero_auxo	classes_dropped_small
+L.Lysine	2217.9858871883603	2312.036190817639	94.05030362927891	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Isoleucine	4132.867155331903	4272.026634195082	139.15947886317917	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Arginine	3406.4310524434036	3492.140328226547	85.70927578314331	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Serine	2627.7004019219976	2683.9014101509974	56.201008228999854	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Methionine	4235.9190801357345	4351.847032608907	115.92795247317281	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Tryptophan	4236.079701171601	4524.979068090235	288.89936691863386	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Phenylalanine	3877.002904524487	4041.247376083625	164.24447155913822	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Tyrosine	3783.088032100879	3965.759974164424	182.67194206354498	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Cysteine	2776.8180031305073	2900.4054836847404	123.58748055423303	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Leucine	3774.9442355424703	3907.3101576458243	132.36592210335402	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Histidine	3975.4980831836	4113.580725548176	138.0826423645758	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Proline	4349.137464609848	4483.423760680779	134.2862960709308	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Asparagine	2375.567941239557	2455.989937086539	80.4219958469821	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Valine	4134.265118852768	4241.386241545506	107.12112269273803	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Threonine	3975.4125032134534	4128.718920741227	153.3064175277732	7	animal_digestive; animal_other; aquatic_other; freshwater; marine; plant_associated; soil	FALSE	FALSE	4562		
+L.Glutamine	1747.782375364594	1902.2672276634153	154.48485229882135	6	animal_digestive; animal_other; aquatic_other; freshwater; marine; soil	FALSE	FALSE	4478	plant_associated	

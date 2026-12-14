@@ -1,0 +1,17 @@
+Amino acid	delta_AIC	Enrichment fold-range	Crossover bin	Crossover mid.	Burden pattern
+L-Isoleucine	4895.9	575.27	3-4	3.5	moderate-burden
+L-Serine	185.6	7.69	3-4	3.5	moderate-burden
+L-Tryptophan	2407.1	6.83	3-4	3.5	moderate-burden
+L-Valine	4207.7	288.23	3-4	3.5	moderate-burden
+L-Arginine	4023.4	67.94	5-6	5.5	mid-burden
+L-Methionine	2809.7	8.71	5-6	5.5	mid-burden
+L-Phenylalanine	3920.9	21.98	5-6	5.5	mid-burden
+L-Tyrosine	3702.9	40.31	5-6	5.5	mid-burden
+L-Leucine	4820.7	94.51	5-6	5.5	mid-burden
+L-Histidine	3793.3	16.85	5-6	5.5	mid-burden
+L-Proline	2948.7	14.47	5-6	5.5	mid-burden
+L-Threonine	3479.6	16.76	5-6	5.5	mid-burden
+L-Cysteine	1537.2	61.67	7-8	7.5	mid-burden
+L-Lysine	1748.5	595.84	9-10	9.5	high-burden
+L-Asparagine	1304.5	59.66	9-10	9.5	high-burden
+L-Glutamine	1124.4	125.26	11-12	11.5	extreme-burden

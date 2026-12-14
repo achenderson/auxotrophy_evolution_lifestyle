@@ -1,0 +1,10 @@
+set	group	n_genomes
+env	global	8249
+env	aquatic	2831
+env	soil	355
+env	animal	2391
+env	plant	101
+phylum	global	8249
+phylum	Firmicutes_A	1334
+phylum	Proteobacteria	2144
+phylum	Bacteroidota	1790

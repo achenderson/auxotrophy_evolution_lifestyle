@@ -1,0 +1,14 @@
+held_out_class	n_pairs_tested	n_concordant	pct_concordant	n_test_genomes
+Bacteroidia	71	65	91.5	1294
+Gammaproteobacteria	82	75	91.5	902
+Alphaproteobacteria	80	77	96.2	865
+Clostridia	79	50	63.3	836
+Verrucomicrobiae	55	48	87.3	198
+Actinomycetia	28	26	92.9	158
+Bacilli	60	47	78.3	128
+Phycisphaerae	72	34	47.2	114
+Acidimicrobiia	27	12	44.4	113
+Cyanobacteriia	21	16	76.2	113
+Planctomycetes	15	13	86.7	88
+Acidobacteriae	27	18	66.7	73
+Spirochaetia	27	23	85.2	65

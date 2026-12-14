@@ -1,0 +1,15 @@
+Loaded 459 genomes across 4 environments.
+L.Tryptophan: 163 auxotrophs / 459 genomes (35.5% auxotrophic)
+
+--- Phylogenetic signal ---
+alpha (phylogenetic rate) : 2.5999
+evolutionary half-life    : 0.2666 (fraction of unit tree height)
+
+--- Environment model (phyloglm, sum-to-zero contrasts) ---
+            Estimate StdErr p.value
+(Intercept)  -0.5699 0.3203  0.0752
+broadclass1   1.1337 0.2443  0.0000
+broadclass2   0.2305 0.1887  0.2219
+broadclass3  -1.0034 0.2314  0.0000
+
+Done in 0.1 s. Results written to expected_output/demo_results.tsv

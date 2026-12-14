@@ -1,0 +1,9 @@
+Group	Pair type	N	Intercept	Slope	Std. error (slope)	R<c2><b2>	P (slope <e2><89><a0> 1)	Sig
+Global	Doubles	120	0.01836	1.9205	0.0464	0.936	2.08e-39	***
+Proteobacteria	Doubles	120	0.02707	2.5048	0.1254	0.772	3.51e-22	***
+Firmicutes_A	Doubles	120	0.03175	1.2741	0.0509	0.842	3.66e-7	***
+Bacteroidota	Doubles	120	0.01172	1.4642	0.0185	0.982	3.76e-49	***
+Global	Triples	560	0.0202	4.742	0.0644	0.907	8.809999999999996e-239	***
+Proteobacteria	Triples	560	0.02802	10.5797	0.3868	0.573	6.629999999999999e-92	***
+Firmicutes_A	Triples	560	0.02917	2.6124	0.0773	0.672	8.189999999999999e-72	***
+Bacteroidota	Triples	560	0.0156	2.3677	0.0167	0.973	4.33e-313	***

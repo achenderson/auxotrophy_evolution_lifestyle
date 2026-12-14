@@ -1,0 +1,20 @@
+# Cohort manifest
+generated: 2026-10-13T14:06:47+0200
+R: R version 4.4.2 (2024-10-31)
+completeness threshold: >= 85
+
+## Input files
+  ../data/FINAL_high_qual_auxos_and_env.tsv  md5=c59849a17a588088b34bba398b2dcc2b  bytes=2958872
+  ../data/fuso_rooted_bac120.nwk  md5=c4a10025b6538a936f35a6d9672435f4  bytes=6281027
+
+## Cohort sizes
+  all_high_quality = 16398
+  mags = 16398
+  mags_tree = 12603
+  mags_tree_env = 7398
+
+## Environment levels treated as named habitats
+  animal, aquatic, soil, plant
+
+Every downstream script must read a cohort file from cohorts/ and must not
+filter genomes itself. If a figure needs a different set, add a cohort here.

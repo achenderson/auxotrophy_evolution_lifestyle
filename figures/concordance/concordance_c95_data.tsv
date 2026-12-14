@@ -1,0 +1,342 @@
+key	value_main	value_sens	agree	panel
+L.Glutamine	0.13009219551276033	0.1966182242538526	same sign	halflife
+L.Asparagine	0.05518544221357897	0.05200861879198695	same sign	halflife
+L.Serine	0.03443077406792265	0.04606777566538902	same sign	halflife
+L.Lysine	0.20566052341786212	0.20746335807391403	same sign	halflife
+L.Cysteine	0.09326831161891053	0.1166031147962124	same sign	halflife
+L.Tyrosine	0.14270138138405838	0.1571400536818758	same sign	halflife
+L.Arginine	0.18725696533495712	0.2064061341500694	same sign	halflife
+L.Threonine	0.15013036690266895	0.19143170288328365	same sign	halflife
+L.Valine	0.12798929919256025	0.1506355237549813	same sign	halflife
+L.Leucine	0.17102616790250236	0.2082388077826851	same sign	halflife
+L.Phenylalanine	0.15124690726567636	0.1712642083217463	same sign	halflife
+L.Isoleucine	0.14178777700451578	0.15893738637134724	same sign	halflife
+L.Histidine	0.14291390820693484	0.16341997989384735	same sign	halflife
+L.Methionine	0.13642290722293526	0.1612386039576917	same sign	halflife
+L.Proline	0.11184669506919762	0.12902272503037196	same sign	halflife
+L.Tryptophan	0.13075123386027593	0.16366867362235682	same sign	halflife
+L.Arginine	0.465	0.454	same sign	r2phylo
+L.Histidine	0.443	0.414	same sign	r2phylo
+L.Leucine	0.438	0.434	same sign	r2phylo
+L.Tryptophan	0.427	0.475	same sign	r2phylo
+L.Threonine	0.421	0.439	same sign	r2phylo
+L.Isoleucine	0.417	0.421	same sign	r2phylo
+L.Methionine	0.409	0.411	same sign	r2phylo
+L.Valine	0.403	0.433	same sign	r2phylo
+L.Phenylalanine	0.402	0.399	same sign	r2phylo
+L.Tyrosine	0.385	0.397	same sign	r2phylo
+L.Proline	0.373	0.361	same sign	r2phylo
+L.Lysine	0.289	0.238	same sign	r2phylo
+L.Cysteine	0.274	0.236	same sign	r2phylo
+L.Asparagine	0.218	0.174	same sign	r2phylo
+L.Glutamine	0.137	0.136	same sign	r2phylo
+L.Serine	0.026	0.036	same sign	r2phylo
+L.Lysine animal	0.8571143942146433	0.7623726775545291	same sign	env
+L.Lysine aquatic	0.8729882281756363	0.7798892321464175	same sign	env
+L.Lysine soil	-0.04752709373946662	-0.2456553548011823	same sign	env
+L.Lysine plant	-1.6825755286508128	-1.296606554899764	same sign	env
+L.Isoleucine animal	-0.13119789012291738	-0.13713407769851352	same sign	env
+L.Isoleucine aquatic	0.17620569228726188	0.07969927370157717	same sign	env
+L.Isoleucine soil	0.17219321159284157	0.07800998177212536	same sign	env
+L.Isoleucine plant	-0.2172010137571861	-0.02057517777518901	same sign	env
+L.Arginine animal	0.4923831976239995	0.4675735450572025	same sign	env
+L.Arginine aquatic	0.4585051601212444	0.4497888352718819	same sign	env
+L.Arginine soil	-0.4589843552156728	-0.31222836164269685	same sign	env
+L.Arginine plant	-0.49190400252957106	-0.6051340186863876	same sign	env
+L.Serine animal	0.8427989720528811	0.6002288452458006	same sign	env
+L.Serine aquatic	0.1757299476857168	0.07922192307283084	same sign	env
+L.Serine soil	-0.491569556151152	-0.43820224873964536	same sign	env
+L.Serine plant	-0.5269593635874461	-0.241248519578986	same sign	env
+L.Methionine animal	0.4875845266435083	0.38036809343084776	same sign	env
+L.Methionine aquatic	0.44855238911467465	0.3613095060855097	same sign	env
+L.Methionine soil	-0.3488834821141888	-0.27513631336737177	same sign	env
+L.Methionine plant	-0.5872534336439941	-0.4665412861489857	same sign	env
+L.Tryptophan animal	0.916311222678068	0.7785704977606674	same sign	env
+L.Tryptophan aquatic	0.8391333054290483	0.709171773796159	same sign	env
+L.Tryptophan soil	-0.5524272893597276	-0.2320699491219728	same sign	env
+L.Tryptophan plant	-1.203017238747389	-1.2556723224348536	same sign	env
+L.Phenylalanine animal	0.6424440433685306	0.45504057352314353	same sign	env
+L.Phenylalanine aquatic	0.6231470721889282	0.44609973304634776	same sign	env
+L.Phenylalanine soil	-0.221460614991787	-0.3910675505981303	same sign	env
+L.Phenylalanine plant	-1.0441305005656718	-0.5100727559713609	same sign	env
+L.Tyrosine animal	0.04200362506068151	0.23535605513076452	same sign	env
+L.Tyrosine aquatic	0.2544103366111061	-0.06689782848907985	sign differs	env
+L.Tyrosine soil	-0.24431394425996725	-0.16026343908521218	same sign	env
+L.Tyrosine plant	-0.05210001741182038	-0.00819478755647248	same sign	env
+L.Cysteine animal	0.7355945095701634	0.957861510325606	same sign	env
+L.Cysteine aquatic	0.7543684823741471	0.980411399115146	same sign	env
+L.Cysteine soil	-0.8941349024467937	-0.5143299191638787	same sign	env
+L.Cysteine plant	-0.5958280894975168	-1.4239429902768732	same sign	env
+L.Leucine animal	0.5799073996139998	0.5615900613637174	same sign	env
+L.Leucine aquatic	0.4883825489554678	0.46149801213972824	same sign	env
+L.Leucine soil	-0.37428799874689817	-0.20826686607551564	same sign	env
+L.Leucine plant	-0.6940019498225696	-0.81482120742793	same sign	env
+L.Histidine animal	0.4775373083824058	0.39295338402629393	same sign	env
+L.Histidine aquatic	0.4930971113718801	0.41697585148284366	same sign	env
+L.Histidine soil	-0.4541418287858805	-0.30075903955773026	same sign	env
+L.Histidine plant	-0.5164925909684055	-0.5091701959514074	same sign	env
+L.Proline animal	-0.0155319388624318	0.02464723568669619	sign differs	env
+L.Proline aquatic	0.3095366799707571	0.2770862803859606	same sign	env
+L.Proline soil	-0.22306185366561643	-0.4382746120996298	same sign	env
+L.Proline plant	-0.07094288744270888	0.13654109602697306	sign differs	env
+L.Asparagine animal	0.09505331271679145	0.14834655607722072	same sign	env
+L.Asparagine aquatic	0.5101269395504736	0.6214334637564101	same sign	env
+L.Asparagine soil	-0.8577710623575959	-1.156395592165399	same sign	env
+L.Asparagine plant	0.2525908100903309	0.38661557233176824	same sign	env
+L.Valine animal	-0.10169178926870497	-0.03467524536643676	same sign	env
+L.Valine aquatic	0.17337941781465807	0.11555731887915484	same sign	env
+L.Valine soil	0.1748886833806026	0.17405886448841718	same sign	env
+L.Valine plant	-0.2465763119265557	-0.25494093800113526	same sign	env
+L.Threonine animal	0.5118228788181077	0.4285179662499926	same sign	env
+L.Threonine aquatic	0.4570762535834798	0.3982850420662812	same sign	env
+L.Threonine soil	-0.4170131636644831	-0.19484973481701515	same sign	env
+L.Threonine plant	-0.5518859687371045	-0.6319532734992587	same sign	env
+L.Glutamine animal	0.8621143946047873	0.9371149448586588	same sign	env
+L.Glutamine aquatic	0.9008785911156808	1.0170038209386825	same sign	env
+L.Glutamine soil	-1.762992985720468	-1.9541187657973411	same sign	env
+cog_C 1-2	0.0036	-0.0172	sign differs	cog
+cog_C 3-4	0.042	0.0164	same sign	cog
+cog_C 5-6	0.0785	-0.0051	sign differs	cog
+cog_C 7-8	0.0042	0.0501	same sign	cog
+cog_C 9-10	0.0471	0.1203	same sign	cog
+cog_C 11-12	0.0867	0.1221	same sign	cog
+cog_C 13-14	0.0023	-0.1031	sign differs	cog
+cog_D 1-2	0.0592	0.0742	same sign	cog
+cog_D 3-4	0.0817	0.1146	same sign	cog
+cog_D 5-6	0.1293	0.1572	same sign	cog
+cog_D 7-8	0.1609	0.1585	same sign	cog
+cog_D 9-10	0.2143	0.2371	same sign	cog
+cog_D 11-12	0.2471	0.2649	same sign	cog
+cog_D 13-14	0.259	0.286	same sign	cog
+cog_E 1-2	-0.0324	-0.0509	same sign	cog
+cog_E 3-4	-0.0611	-0.0529	same sign	cog
+cog_E 5-6	-0.2163	-0.2272	same sign	cog
+cog_E 7-8	-0.6145	-0.6709	same sign	cog
+cog_E 9-10	-0.8238	-0.9219	same sign	cog
+cog_E 11-12	-1.0084	-0.9745	same sign	cog
+cog_E 13-14	-0.9494	-0.8379	same sign	cog
+cog_F 1-2	0.11	0.095	same sign	cog
+cog_F 3-4	0.1731	0.1423	same sign	cog
+cog_F 5-6	0.2554	0.2428	same sign	cog
+cog_F 7-8	0.3243	0.3167	same sign	cog
+cog_F 9-10	0.4064	0.3931	same sign	cog
+cog_F 11-12	0.4861	0.5472	same sign	cog
+cog_F 13-14	0.3572	0.3306	same sign	cog
+cog_G 1-2	-0.0671	-0.0711	same sign	cog
+cog_G 3-4	-0.012	-0.1163	same sign	cog
+cog_G 5-6	-0.4145	-0.5054	same sign	cog
+cog_G 7-8	-0.7434	-0.7668	same sign	cog
+cog_G 9-10	-0.9248	-1.1794	same sign	cog
+cog_G 11-12	-0.8151	-0.9518	same sign	cog
+cog_G 13-14	-0.7581	-0.6846	same sign	cog
+cog_H 1-2	0.0537	0.0637	same sign	cog
+cog_H 3-4	0.0715	0.0784	same sign	cog
+cog_H 5-6	0.0426	0.0254	same sign	cog
+cog_H 7-8	0.0084	-0.0791	sign differs	cog
+cog_H 9-10	0.0401	0.0476	same sign	cog
+cog_H 11-12	0.0562	0.089	same sign	cog
+cog_H 13-14	0.0065	-0.0236	sign differs	cog
+cog_I 1-2	0.006	-0.0098	sign differs	cog
+cog_I 3-4	-0.0011	-0.022	same sign	cog
+cog_I 5-6	0.0456	0.0523	same sign	cog
+cog_I 7-8	-0.0104	0.0094	sign differs	cog
+cog_I 9-10	0.0856	0.0655	same sign	cog
+cog_I 11-12	0.0974	0.1014	same sign	cog
+cog_I 13-14	0.0607	0.0035	same sign	cog
+cog_J 1-2	0.2406	0.2629	same sign	cog
+cog_J 3-4	0.4471	0.5307	same sign	cog
+cog_J 5-6	0.7205	0.8842	same sign	cog
+cog_J 7-8	0.9591	1.0557	same sign	cog
+cog_J 9-10	1.2569	1.4717	same sign	cog
+cog_J 11-12	1.6192	1.876	same sign	cog
+cog_J 13-14	1.746	1.573	same sign	cog
+cog_K 1-2	-0.1482	-0.1692	same sign	cog
+cog_K 3-4	-0.3267	-0.4077	same sign	cog
+cog_K 5-6	-0.4618	-0.6816	same sign	cog
+cog_K 7-8	-0.4927	-0.7206	same sign	cog
+cog_K 9-10	-0.6323	-0.8273	same sign	cog
+cog_K 11-12	-0.8187	-1.1524	same sign	cog
+cog_K 13-14	-0.633	-0.6177	same sign	cog
+cog_L 1-2	0.01	0.0281	same sign	cog
+cog_L 3-4	-0.0877	0.0149	sign differs	cog
+cog_L 5-6	0.0768	0.2279	same sign	cog
+cog_L 7-8	0.2756	0.3542	same sign	cog
+cog_L 9-10	0.3727	0.5367	same sign	cog
+cog_L 11-12	0.4934	0.6724	same sign	cog
+cog_L 13-14	0.5316	0.6907	same sign	cog
+cog_M 1-2	0.0306	0.015	same sign	cog
+cog_M 3-4	0.0736	0.1952	same sign	cog
+cog_M 5-6	0.25	0.456	same sign	cog
+cog_M 7-8	0.418	0.5161	same sign	cog
+cog_M 9-10	0.4459	0.5312	same sign	cog
+cog_M 11-12	0.4334	0.4341	same sign	cog
+cog_M 13-14	0.3498	0.3399	same sign	cog
+cog_N 1-2	-0.049	-0.0438	same sign	cog
+cog_N 3-4	-0.0774	-0.1021	same sign	cog
+cog_N 5-6	-0.043	-0.0854	same sign	cog
+cog_N 7-8	0.0161	0.0205	same sign	cog
+cog_N 9-10	-0.0656	-0.1144	same sign	cog
+cog_N 11-12	-0.0874	-0.0741	same sign	cog
+cog_N 13-14	-0.0253	-0.0742	same sign	cog
+cog_O 1-2	0.0431	0.0278	same sign	cog
+cog_O 3-4	0.10780000000000001	0.0664	same sign	cog
+cog_O 5-6	0.1631	0.1564	same sign	cog
+cog_O 7-8	0.2683	0.2949	same sign	cog
+cog_O 9-10	0.3715	0.4419	same sign	cog
+cog_O 11-12	0.43120000000000003	0.4815	same sign	cog
+cog_O 13-14	0.4064	0.359	same sign	cog
+cog_P 1-2	-0.041	-0.07	same sign	cog
+cog_P 3-4	-0.0697	-0.153	same sign	cog
+cog_P 5-6	-0.2005	-0.2779	same sign	cog
+cog_P 7-8	-0.2571	-0.2394	same sign	cog
+cog_P 9-10	-0.2941	-0.336	same sign	cog
+cog_P 11-12	-0.3405	-0.4492	same sign	cog
+cog_P 13-14	-0.3196	-0.3563	same sign	cog
+cog_Q 1-2	-0.0724	-0.0629	same sign	cog
+cog_Q 3-4	-0.085	-0.0463	same sign	cog
+cog_Q 5-6	-0.1168	-0.0696	same sign	cog
+cog_Q 7-8	-0.1556	-0.1539	same sign	cog
+cog_Q 9-10	-0.2325	-0.263	same sign	cog
+cog_Q 11-12	-0.2439	-0.3331	same sign	cog
+cog_Q 13-14	-0.2093	-0.2533	same sign	cog
+cog_T 1-2	-0.0774	-0.0741	same sign	cog
+cog_T 3-4	-0.1638	-0.2121	same sign	cog
+cog_T 5-6	-0.1972	-0.2406	same sign	cog
+cog_T 7-8	-0.2328	-0.394	same sign	cog
+cog_T 9-10	-0.3505	-0.6229	same sign	cog
+cog_T 11-12	-0.7065	-1.0455	same sign	cog
+cog_T 13-14	-0.6237	-0.7064	same sign	cog
+cog_U 1-2	-0.0141	0	sign differs	cog
+cog_U 3-4	-0.0022	0.0443	sign differs	cog
+cog_U 5-6	0.0868	0.1165	same sign	cog
+cog_U 7-8	0.2292	0.2956	same sign	cog
+cog_U 9-10	0.2226	0.3125	same sign	cog
+cog_U 11-12	0.1903	0.2217	same sign	cog
+cog_U 13-14	0.2015	0.2324	same sign	cog
+cog_V 1-2	-0.0512	-0.0669	same sign	cog
+cog_V 3-4	-0.1178	-0.1203	same sign	cog
+cog_V 5-6	-0.1131	-0.0998	same sign	cog
+cog_V 7-8	-0.0228	-0.0365	same sign	cog
+cog_V 9-10	-0.1197	-0.1071	same sign	cog
+cog_V 11-12	-0.053900000000000003	-0.0814	same sign	cog
+cog_V 13-14	-0.1042	-0.084	same sign	cog
+Glutamine-Asparagine	6.140502202740697	7.1933249107998165	same sign	cooc
+Glutamine-Serine	4.07164945083682	4.424263272560486	same sign	cooc
+Glutamine-Lysine	7.892718424006082	8.53250773993808	same sign	cooc
+Glutamine-Cysteine	5.191890682954442	5.913351883058353	same sign	cooc
+Glutamine-Tyrosine	3.2980660158066017	3.467252626871866	same sign	cooc
+Glutamine-Arginine	3.379724989612222	3.4741680260106302	same sign	cooc
+Glutamine-Threonine	2.67786033761362	2.886305087337079	same sign	cooc
+Glutamine-Valine	1.5068493582122224	1.5753885642530108	same sign	cooc
+Glutamine-Leucine	2.90524963555928	3.014606355059272	same sign	cooc
+Glutamine-Phenylalanine	2.9892394466384595	3.123981663190281	same sign	cooc
+Glutamine-Isoleucine	2.579606908050522	2.719524379263133	same sign	cooc
+Glutamine-Histidine	2.758675009646886	3.0055995666721618	same sign	cooc
+Glutamine-Methionine	2.706317050062085	2.9097916096806284	same sign	cooc
+Glutamine-Proline	2.637393188631946	2.9159832675537065	same sign	cooc
+Glutamine-Tryptophan	2.2123500116057975	2.463496498528968	same sign	cooc
+Asparagine-Serine	2.796040013227513	3.0820572440901284	same sign	cooc
+Asparagine-Lysine	4.9633946148161225	5.662372929805442	same sign	cooc
+Asparagine-Cysteine	5.1614832835268025	6.218482147925299	same sign	cooc
+Asparagine-Tyrosine	3.0163891828336276	3.3053449071993697	same sign	cooc
+Asparagine-Arginine	3.0491373095299186	3.251368597007249	same sign	cooc
+Asparagine-Threonine	2.6542289371187424	2.929480152798538	same sign	cooc
+Asparagine-Valine	1.983513151842094	2.0315744210332327	same sign	cooc
+Asparagine-Leucine	2.7575781849096344	2.931537372006964	same sign	cooc
+Asparagine-Phenylalanine	2.765031843620456	2.97040805499556	same sign	cooc
+Asparagine-Isoleucine	2.5171049854844316	2.701057397571788	same sign	cooc
+Asparagine-Histidine	2.6400398978156665	2.943246909660542	same sign	cooc
+Asparagine-Methionine	2.4017303670960493	2.6915217111522165	same sign	cooc
+Asparagine-Proline	2.5423427185238214	2.866532023414233	same sign	cooc
+Asparagine-Tryptophan	2.13899344669681	2.404401992643338	same sign	cooc
+Serine-Lysine	2.851844483930779	3.1178004033249715	same sign	cooc
+Serine-Cysteine	3.085083077105014	3.4240037505860292	same sign	cooc
+Serine-Tyrosine	1.644071527777778	1.721221428754255	same sign	cooc
+Serine-Arginine	1.7860132794457273	1.8829434930749147	same sign	cooc
+Serine-Threonine	1.5507455256746625	1.6046212467611645	same sign	cooc
+Serine-Valine	1.314616461234475	1.3536923065610775	same sign	cooc
+Serine-Leucine	1.597473632418248	1.682119572756277	same sign	cooc
+Serine-Phenylalanine	1.5710805934242178	1.644032409329213	same sign	cooc
+Serine-Isoleucine	1.52834733201581	1.6266784712999849	same sign	cooc
+Serine-Histidine	1.5755888336347197	1.7758937794826228	same sign	cooc
+Serine-Methionine	1.518226419655415	1.5930525160313191	same sign	cooc
+Serine-Proline	1.5823008008231925	1.7581754782772594	same sign	cooc
+Serine-Tryptophan	1.400421277665996	1.522328446993839	same sign	cooc
+Lysine-Cysteine	4.041958197337662	4.708230369660598	same sign	cooc
+Lysine-Tyrosine	3.0906842466694138	3.2325597403062245	same sign	cooc
+Lysine-Arginine	3.5040300088210863	3.644284510702709	same sign	cooc
+Lysine-Threonine	2.6981845912643188	2.941576902267473	same sign	cooc
+Lysine-Valine	2.1068497841138902	2.210403175861177	same sign	cooc
+Lysine-Leucine	2.9803367744684977	3.1665398331766563	same sign	cooc
+Lysine-Phenylalanine	2.8741647444596325	3.0014040971853553	same sign	cooc
+Lysine-Isoleucine	2.648975081358788	2.81844959377062	same sign	cooc
+Lysine-Histidine	2.791602161040912	3.064656528945657	same sign	cooc
+Lysine-Methionine	2.6531078809246886	2.873234131566026	same sign	cooc
+Lysine-Proline	2.5619077787206033	2.824001703111219	same sign	cooc
+Lysine-Tryptophan	2.2069542453378226	2.4773411135572436	same sign	cooc
+Cysteine-Tyrosine	2.6326042257962787	2.8750273372232376	same sign	cooc
+Cysteine-Arginine	2.772009762257991	3.063472619209654	same sign	cooc
+Cysteine-Threonine	2.4219815352494045	2.7025941553367714	same sign	cooc
+Cysteine-Valine	1.95911800427923	2.1089557527461342	same sign	cooc
+Cysteine-Leucine	2.5457260724875095	2.73296038180123	same sign	cooc
+Cysteine-Phenylalanine	2.4876942125623724	2.742445260652301	same sign	cooc
+Cysteine-Isoleucine	2.330312333531976	2.5911399609518524	same sign	cooc
+Cysteine-Histidine	2.4527368563319367	2.765982031093763	same sign	cooc
+Cysteine-Methionine	2.22819273292909	2.5079888590498856	same sign	cooc
+Cysteine-Proline	2.3742084166029516	2.6784230360421293	same sign	cooc
+Cysteine-Tryptophan	2.0435735102601007	2.29294237238909	same sign	cooc
+Tyrosine-Arginine	2.6671131639722865	2.820764255795577	same sign	cooc
+Tyrosine-Threonine	2.2426066966516744	2.4736679549856233	same sign	cooc
+Tyrosine-Valine	2.1566824739681345	2.3209490955594805	same sign	cooc
+Tyrosine-Leucine	2.5102595433544166	2.6964428534822145	same sign	cooc
+Tyrosine-Phenylalanine	2.970904214559387	3.1380147529005344	same sign	cooc
+Tyrosine-Isoleucine	2.3067032379127244	2.488919236667704	same sign	cooc
+Tyrosine-Histidine	2.272659995981515	2.5031009861609115	same sign	cooc
+Tyrosine-Methionine	2.1012455071104865	2.261547478161986	same sign	cooc
+Tyrosine-Proline	2.170340571064981	2.366528273817374	same sign	cooc
+Tyrosine-Tryptophan	1.9506114783941748	2.17958167554418	same sign	cooc
+Arginine-Threonine	2.389205570424949	2.614657285720607	same sign	cooc
+Arginine-Valine	2.291546231532724	2.4827715763564675	same sign	cooc
+Arginine-Leucine	2.679572715635113	2.861083144277538	same sign	cooc
+Arginine-Phenylalanine	2.5574220623723263	2.703878377232332	same sign	cooc
+Arginine-Isoleucine	2.434231921124544	2.628922303617073	same sign	cooc
+Arginine-Histidine	2.450078638875084	2.705071820910172	same sign	cooc
+Arginine-Methionine	2.2467092505432613	2.421449706827382	same sign	cooc
+Arginine-Proline	2.2582776355139105	2.480264849927494	same sign	cooc
+Arginine-Tryptophan	2.006385790825454	2.253272750947456	same sign	cooc
+Threonine-Valine	2.0596678514337112	2.283849145949602	same sign	cooc
+Threonine-Leucine	2.349141033036167	2.576276567870409	same sign	cooc
+Threonine-Phenylalanine	2.2215548200238295	2.4215580462155804	same sign	cooc
+Threonine-Isoleucine	2.145282775428671	2.37998552527105	same sign	cooc
+Threonine-Histidine	2.1122839574787657	2.369185647516055	same sign	cooc
+Threonine-Methionine	2.1873277496272965	2.431702758845884	same sign	cooc
+Threonine-Proline	2.035029952811712	2.289623975120158	same sign	cooc
+Threonine-Tryptophan	1.7187690288227546	1.9338125250808489	same sign	cooc
+Valine-Leucine	2.5255664115888	2.7296076450000335	same sign	cooc
+Valine-Phenylalanine	2.121206212938904	2.260830996330764	same sign	cooc
+Valine-Isoleucine	2.7699584998494133	2.926028210818769	same sign	cooc
+Valine-Histidine	2.0514132718446136	2.2724858864763537	same sign	cooc
+Valine-Methionine	1.9169230020003951	2.076526109714394	same sign	cooc
+Valine-Proline	1.9067801884192404	2.1050698116381525	same sign	cooc
+Valine-Tryptophan	1.8436803951836185	2.0384777882673952	same sign	cooc
+Leucine-Phenylalanine	2.4502754936433635	2.622301201953349	same sign	cooc
+Leucine-Isoleucine	2.595503642494057	2.7866333844220055	same sign	cooc
+Leucine-Histidine	2.308884850936026	2.544788587115725	same sign	cooc
+Leucine-Methionine	2.1417038157518937	2.327360917030415	same sign	cooc
+Leucine-Proline	2.168111406615884	2.388083597792835	same sign	cooc
+Leucine-Tryptophan	1.9537269757306168	2.1627721562196394	same sign	cooc
+Phenylalanine-Isoleucine	2.233152739409653	2.389012177583918	same sign	cooc
+Phenylalanine-Histidine	2.1938607087389483	2.4099212505474275	same sign	cooc
+Phenylalanine-Methionine	2.044533039632671	2.1728450780030713	same sign	cooc
+Phenylalanine-Proline	2.0894075631192743	2.289429905031703	same sign	cooc
+Phenylalanine-Tryptophan	1.8263238498467032	2.0458248108788983	same sign	cooc
+Isoleucine-Histidine	2.152566960732268	2.3900466011903236	same sign	cooc
+Isoleucine-Methionine	1.9916783030181744	2.1555876341887057	same sign	cooc
+Isoleucine-Proline	2.003981248252569	2.223463832782284	same sign	cooc
+Isoleucine-Tryptophan	1.8948221436828971	2.100941222817009	same sign	cooc
+Histidine-Methionine	2.0319180890323336	2.2488009949642613	same sign	cooc
+Histidine-Proline	2.106720161130607	2.3237909763756317	same sign	cooc
+Histidine-Tryptophan	1.781099721553293	2.0181112924826055	same sign	cooc
+Methionine-Proline	1.868606326395622	2.0618333498004615	same sign	cooc
+Methionine-Tryptophan	1.6090687181154035	1.8059569321616449	same sign	cooc
+Proline-Tryptophan	1.686235934885311	1.8782420854436384	same sign	cooc
