@@ -59,10 +59,29 @@ submission, kept for comparison with the multi-start fits now reported (set
 | `supp_validation_data.tsv` | gapseq predictions and laboratory phenotypes for the benchmark strains |
 | `mag_validation_data_v2.tsv` | gapseq predictions for simulated MAGs and their source genomes |
 | `amino_acid_costs.tsv` | published biosynthetic costs (Akashi & Gojobori 2002; Kaleta et al. 2013) |
+| `compounds_for_auxotrophy.csv` | compounds removed one at a time when calling auxotrophies (upstream step) |
 | `traits_cog_categories_FULL.tsv` | eggNOG COG annotations per gene (2 GB; **on Figshare only**, see below) |
 
 The COG table is only read by script 01. Its outputs (`results/models/` and
 `results/models_all/`) are included, so every later script runs without it.
+
+## Upstream step: metabolic models and auxotrophy calls
+
+The auxotrophy predictions were made once, on an HPC cluster, and are provided
+in `data/`, so this step does not need to be rerun. For each genome, a model was
+built from its predicted proteins with gapseq v1.2 (commit e3210c0f):
+
+```
+gapseq doall <genome_proteins.faa>
+```
+
+Auxotrophies were then called from each model by flux balance analysis with
+`scripts/upstream/predict_auxotrophy.R` (R 4.3.1, sybil 2.2.1, cplexAPI 22.1.2
+with IBM ILOG CPLEX):
+
+```
+Rscript predict_auxotrophy.R <model.RDS> ../../data/compounds_for_auxotrophy.csv <output_folder>
+```
 
 ## Running the pipeline
 
